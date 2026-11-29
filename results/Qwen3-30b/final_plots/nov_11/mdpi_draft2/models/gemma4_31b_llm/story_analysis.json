@@ -1,0 +1,2172 @@
+[
+ {
+  "sentence": "A young knight rode through the forest.",
+  "words": [
+   [
+    "young",
+    [
+     "young"
+    ],
+    "property"
+   ],
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "forest",
+    [
+     "forest"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "forest",
+     "has",
+     "path"
+    ],
+    "reason": "vague relation 'has' -- be more specific"
+   }
+  ],
+  "stated": [
+   [
+    "young"
+   ],
+   [
+    "knight"
+   ],
+   [
+    "forest"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "is",
+    "young"
+   ],
+   [
+    "knight",
+    "rode through",
+    "forest"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "young"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "brave"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "noble"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "knight",
+     "wears",
+     "armor"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "knight",
+     "rides",
+     "horse"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "forest",
+     "is",
+     "green"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "forest",
+     "is",
+     "dense"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "forest",
+     "contains",
+     "trees"
+    ],
+    "from": []
+   },
+   {
+    "triplet": [
+     "path",
+     "is",
+     "dense"
+    ],
+    "from": [
+     "forest"
+    ]
+   }
+  ],
+  "context": "A young knight rode through the forest."
+ },
+ {
+  "sentence": "The knight was unfamiliar with the country.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "unfamiliar",
+    [
+     "unfamiliar"
+    ],
+    "property"
+   ],
+   [
+    "country",
+    [
+     "country"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "unfamiliar",
+     "with",
+     "country"
+    ],
+    "reason": "relation 'with' contains no verb"
+   },
+   {
+    "triplet": [
+     "country",
+     "has",
+     "border"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "country",
+     "has",
+     "landmark"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "unfamiliar"
+   ],
+   [
+    "country"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "is",
+    "unfamiliar"
+   ],
+   [
+    "knight",
+    "is in",
+    "country"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "lost"
+    ],
+    "from": [
+     "knight",
+     "unfamiliar",
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "confused"
+    ],
+    "from": [
+     "knight",
+     "unfamiliar",
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "country",
+     "is",
+     "foreign"
+    ],
+    "from": [
+     "unfamiliar",
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "country",
+     "is",
+     "unknown"
+    ],
+    "from": [
+     "unfamiliar",
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "country",
+     "is a",
+     "territory"
+    ],
+    "from": [
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is a",
+     "stranger"
+    ],
+    "from": [
+     "knight",
+     "unfamiliar",
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "country",
+     "has",
+     "border"
+    ],
+    "from": [
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "country",
+     "has",
+     "landmark"
+    ],
+    "from": [
+     "country"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "needs",
+     "map"
+    ],
+    "from": [
+     "knight",
+     "unfamiliar",
+     "country"
+    ]
+   }
+  ],
+  "context": "The knight was unfamiliar with the country."
+ },
+ {
+  "sentence": "Suddenly, a dragon appeared.",
+  "words": [
+   [
+    "dragon",
+    [
+     "dragon"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "wings"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "scales"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "claws"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "dragon"
+   ]
+  ],
+  "triplets": [
+   [
+    "dragon",
+    "appeared in",
+    "country"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "huge"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "terrifying"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "ancient"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "powerful"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "fire"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "wings"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "scales"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "beast"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "claws"
+    ],
+    "from": [
+     "dragon"
+    ]
+   }
+  ],
+  "context": "Suddenly, a dragon appeared."
+ },
+ {
+  "sentence": "The dragon was kidnapping a beautiful princess.",
+  "words": [
+   [
+    "dragon",
+    [
+     "dragon"
+    ],
+    "concept"
+   ],
+   [
+    "beautiful",
+    [
+     "beautiful"
+    ],
+    "property"
+   ],
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "castle",
+     "has",
+     "tower"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "dragon",
+     "guards",
+     "treasure"
+    ],
+    "reason": "relation 'guards' contains no verb",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "dragon"
+   ],
+   [
+    "beautiful"
+   ],
+   [
+    "princess"
+   ]
+  ],
+  "triplets": [
+   [
+    "dragon",
+    "kidnapping",
+    "princess"
+   ],
+   [
+    "princess",
+    "is",
+    "beautiful"
+   ],
+   [
+    "dragon",
+    "appeared in",
+    "country"
+   ],
+   [
+    "princess",
+    "is in",
+    "country"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "royal"
+    ],
+    "from": [
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "majestic"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "cruel"
+    ],
+    "from": [
+     "dragon",
+     "kidnapping"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "terrified"
+    ],
+    "from": [
+     "princess",
+     "kidnapping"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "lives in",
+     "castle"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "castle",
+     "has",
+     "tower"
+    ],
+    "from": [
+     "castle"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "captive"
+    ],
+    "from": [
+     "princess",
+     "kidnapping"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "seeks",
+     "rescue"
+    ],
+    "from": [
+     "knight",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "uses",
+     "flight"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "guards",
+     "treasure"
+    ],
+    "from": [
+     "dragon"
+    ]
+   }
+  ],
+  "context": "The dragon was kidnapping a beautiful princess."
+ },
+ {
+  "sentence": "The knight wanted to free the princess.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "castle",
+     "has",
+     "tower"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "princess"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "wanted to free",
+    "princess"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "determined"
+    ],
+    "from": [
+     "knight",
+     "wanted to free"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "shows",
+     "heroism"
+    ],
+    "from": [
+     "knight",
+     "wanted to free"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "performs",
+     "rescue"
+    ],
+    "from": [
+     "knight",
+     "wanted to free"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "captive"
+    ],
+    "from": [
+     "wanted to free",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is in",
+     "castle"
+    ],
+    "from": [
+     "captive",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "castle",
+     "has",
+     "tower"
+    ],
+    "from": [
+     "castle"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is in",
+     "bondage"
+    ],
+    "from": [
+     "captive",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "desperate"
+    ],
+    "from": [
+     "captive",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "noble"
+    ],
+    "from": [
+     "knight",
+     "wanted to free"
+    ]
+   }
+  ],
+  "context": "The knight wanted to free the princess."
+ },
+ {
+  "sentence": "The knight wanted to marry the princess.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "princess",
+     "belongs to",
+     "kingdom"
+    ],
+    "reason": "vague relation 'belongs to' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "kingdom",
+     "has",
+     "crown"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "princess"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "wanted to marry",
+    "princess"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "wanted",
+     "marriage"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "wanted",
+     "marriage"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "feels",
+     "love"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "devoted"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "made",
+     "proposal"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "marriage",
+     "leads to",
+     "wedding"
+    ],
+    "from": [
+     "marriage"
+    ]
+   },
+   {
+    "triplet": [
+     "wedding",
+     "is",
+     "romantic"
+    ],
+    "from": [
+     "wedding"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "hopeful"
+    ],
+    "from": [
+     "knight wanted to marry the princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "belongs to",
+     "kingdom"
+    ],
+    "from": [
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "kingdom",
+     "has",
+     "crown"
+    ],
+    "from": [
+     "kingdom"
+    ]
+   }
+  ],
+  "context": "The knight wanted to marry the princess."
+ },
+ {
+  "sentence": "The knight hurried after the dragon.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "dragon",
+    [
+     "dragon"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "knight",
+     "rides",
+     "steed"
+    ],
+    "reason": "relation 'rides' contains no verb",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "claws"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "scales"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "dragon"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "hurried after",
+    "dragon"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "determined"
+    ],
+    "from": [
+     "knight",
+     "hurried after"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "carries",
+     "sword"
+    ],
+    "from": [
+     "knight",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "carries",
+     "shield"
+    ],
+    "from": [
+     "knight",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "rides",
+     "steed"
+    ],
+    "from": [
+     "knight",
+     "hurried after"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "engages in",
+     "chase"
+    ],
+    "from": [
+     "knight",
+     "hurried after",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "chase",
+     "leads to",
+     "battle"
+    ],
+    "from": [
+     "chase"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "dangerous"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "fierce"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "breathes",
+     "fire"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "claws"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "has",
+     "scales"
+    ],
+    "from": [
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "steed",
+     "is",
+     "fast"
+    ],
+    "from": [
+     "steed"
+    ]
+   }
+  ],
+  "context": "The knight hurried after the dragon."
+ },
+ {
+  "sentence": "The knight and the dragon fought for life and death.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "dragon",
+    [
+     "dragon"
+    ],
+    "concept"
+   ],
+   [
+    "life",
+    [
+     "life"
+    ],
+    "concept"
+   ],
+   [
+    "death",
+    [
+     "death"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "dragon"
+   ],
+   [
+    "life"
+   ],
+   [
+    "death"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "fought",
+    "dragon"
+   ],
+   [
+    "knight",
+    "fought for",
+    "life"
+   ],
+   [
+    "knight",
+    "fought for",
+    "death"
+   ],
+   [
+    "dragon",
+    "fought for",
+    "life"
+   ],
+   [
+    "dragon",
+    "fought for",
+    "death"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "engaged in",
+     "combat"
+    ],
+    "from": [
+     "fought"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "engaged in",
+     "combat"
+    ],
+    "from": [
+     "fought"
+    ]
+   },
+   {
+    "triplet": [
+     "combat",
+     "is",
+     "violent"
+    ],
+    "from": [
+     "fought",
+     "violent"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "struggle for",
+     "survival"
+    ],
+    "from": [
+     "life",
+     "struggle",
+     "survival"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "struggle for",
+     "survival"
+    ],
+    "from": [
+     "life",
+     "struggle",
+     "survival"
+    ]
+   },
+   {
+    "triplet": [
+     "survival",
+     "is",
+     "desperate"
+    ],
+    "from": [
+     "life",
+     "death",
+     "desperate"
+    ]
+   },
+   {
+    "triplet": [
+     "wound",
+     "causes",
+     "blood"
+    ],
+    "from": [
+     "wound",
+     "blood"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "uses",
+     "weapon"
+    ],
+    "from": [
+     "fought",
+     "weapon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "uses",
+     "weapon"
+    ],
+    "from": [
+     "fought",
+     "weapon"
+    ]
+   },
+   {
+    "triplet": [
+     "death",
+     "is",
+     "fate"
+    ],
+    "from": [
+     "death",
+     "fate"
+    ]
+   },
+   {
+    "triplet": [
+     "fate",
+     "is",
+     "critical"
+    ],
+    "from": [
+     "life",
+     "death",
+     "critical"
+    ]
+   }
+  ],
+  "context": "The knight and the dragon fought for life and death."
+ },
+ {
+  "sentence": "Soon, the knight's armor was completely scorched.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "armor",
+    [
+     "armor"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "armor"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "wears",
+    "armor"
+   ],
+   [
+    "armor",
+    "is",
+    "scorched"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "armor",
+     "caused by",
+     "fire"
+    ],
+    "from": [
+     "scorched"
+    ]
+   },
+   {
+    "triplet": [
+     "fire",
+     "produces",
+     "heat"
+    ],
+    "from": [
+     "fire"
+    ]
+   },
+   {
+    "triplet": [
+     "heat",
+     "causes",
+     "burns"
+    ],
+    "from": [
+     "heat"
+    ]
+   },
+   {
+    "triplet": [
+     "burns",
+     "result in",
+     "damage"
+    ],
+    "from": [
+     "burns"
+    ]
+   },
+   {
+    "triplet": [
+     "armor",
+     "is",
+     "blackened"
+    ],
+    "from": [
+     "scorched"
+    ]
+   },
+   {
+    "triplet": [
+     "armor",
+     "is",
+     "ruined"
+    ],
+    "from": [
+     "scorched"
+    ]
+   },
+   {
+    "triplet": [
+     "armor",
+     "is",
+     "hot"
+    ],
+    "from": [
+     "scorched"
+    ]
+   }
+  ],
+  "context": "Soon, the knight's armor was completely scorched."
+ },
+ {
+  "sentence": "At last, the knight killed the dragon.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "dragon",
+    [
+     "dragon"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "dragon"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "killed",
+    "dragon"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "achieved",
+     "victory"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "triumphant"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "is",
+     "dead"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "became",
+     "corpse"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "slayer"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "used",
+     "sword"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "shed",
+     "blood"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "blood",
+     "is",
+     "bloody"
+    ],
+    "from": [
+     "blood"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "delivered",
+     "final"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   },
+   {
+    "triplet": [
+     "dragon",
+     "met",
+     "death"
+    ],
+    "from": [
+     "knight",
+     "killed",
+     "dragon"
+    ]
+   }
+  ],
+  "context": "At last, the knight killed the dragon."
+ },
+ {
+  "sentence": "The knight freed the princess.",
+  "words": [
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ],
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [],
+  "stated": [
+   [
+    "knight"
+   ],
+   [
+    "princess"
+   ]
+  ],
+  "triplets": [
+   [
+    "knight",
+    "freed",
+    "princess"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "brave"
+    ],
+    "from": [
+     "knight",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "hero"
+    ],
+    "from": [
+     "knight",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "relieved"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "thankful"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "happy"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "felt",
+     "gratitude"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "gained",
+     "freedom"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "escaped",
+     "captivity"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "broke",
+     "chains"
+    ],
+    "from": [
+     "princess",
+     "freed"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "performed",
+     "rescue"
+    ],
+    "from": [
+     "knight",
+     "freed"
+    ]
+   }
+  ],
+  "context": "The knight freed the princess."
+ },
+ {
+  "sentence": "The princess was very thankful to the knight.",
+  "words": [
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ],
+   [
+    "thankful",
+    [
+     "thankful"
+    ],
+    "property"
+   ],
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [],
+  "stated": [
+   [
+    "princess"
+   ],
+   [
+    "thankful"
+   ],
+   [
+    "knight"
+   ]
+  ],
+  "triplets": [
+   [
+    "princess",
+    "is",
+    "thankful"
+   ],
+   [
+    "princess",
+    "is thankful to",
+    "knight"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "princess",
+     "feels",
+     "gratitude"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "relieved"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "happy"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "indebted"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "performed",
+     "rescue"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "showed",
+     "heroism"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "provided",
+     "salvation"
+    ],
+    "from": [
+     "thankful"
+    ]
+   },
+   {
+    "triplet": [
+     "gratitude",
+     "is result of",
+     "rescue"
+    ],
+    "from": [
+     "gratitude",
+     "rescue"
+    ]
+   }
+  ],
+  "context": "The princess was very thankful to the knight."
+ },
+ {
+  "sentence": "The princess married the knight.",
+  "words": [
+   [
+    "princess",
+    [
+     "princess"
+    ],
+    "concept"
+   ],
+   [
+    "knight",
+    [
+     "knight"
+    ],
+    "concept"
+   ]
+  ],
+  "rejected": [
+   {
+    "triplet": [
+     "princess",
+     "has",
+     "wedding"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   },
+   {
+    "triplet": [
+     "knight",
+     "has",
+     "wedding"
+    ],
+    "reason": "vague relation 'has' -- be more specific"
+   },
+   {
+    "triplet": [
+     "princess",
+     "has",
+     "crown"
+    ],
+    "reason": "vague relation 'has' -- be more specific",
+    "rescued": "connectivity-critical"
+   }
+  ],
+  "stated": [
+   [
+    "princess"
+   ],
+   [
+    "knight"
+   ]
+  ],
+  "triplets": [
+   [
+    "princess",
+    "married",
+    "knight"
+   ]
+  ],
+  "inferred": [
+   {
+    "triplet": [
+     "princess",
+     "has",
+     "wedding"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "husband"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "wife"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "spouse"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "spouse"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "wedding",
+     "is",
+     "union"
+    ],
+    "from": [
+     "wedding"
+    ]
+   },
+   {
+    "triplet": [
+     "wedding",
+     "is",
+     "celebration"
+    ],
+    "from": [
+     "wedding"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is in",
+     "kingdom"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is in",
+     "kingdom"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "has",
+     "crown"
+    ],
+    "from": [
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "happy"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "happy"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "devoted"
+    ],
+    "from": [
+     "knight",
+     "married",
+     "princess"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "devoted"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "romantic"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "romantic"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "knight",
+     "is",
+     "committed"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   },
+   {
+    "triplet": [
+     "princess",
+     "is",
+     "committed"
+    ],
+    "from": [
+     "princess",
+     "married",
+     "knight"
+    ]
+   }
+  ],
+  "context": "The princess married the knight."
+ }
+]

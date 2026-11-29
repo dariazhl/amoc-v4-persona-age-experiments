@@ -1,0 +1,37 @@
+tag,arm,pair,regime,age,words,persona_text
+primary_R114691,relevant,primary_1,primary,5,9,A kindergartener who enjoys stories about knights and castles
+primary_N1,generic,primary_1,primary,5,12,A 5-year-old who loves helping in the garden and watering the flowers
+primary_PN1,placebo,primary_1,primary,5,12,5-year-old watering and in the who loves garden helping A flowers the
+primary_R188617,relevant,primary_2,primary,11,14,An 11-year-old kid who can't get enough of the 'Phoebe and Her Unicorn' series.
+primary_N2,generic,primary_2,primary,11,11,An 11-year-old who loves baking cookies at home with their dad
+primary_PN2,placebo,primary_2,primary,11,11,11-year-old cookies loves home dad An at their baking who with
+primary_R183033,relevant,primary_3,primary,11,13,A curious and engaged 5th grader who loves hearing stories about historical figures
+primary_N3,generic,primary_3,primary,11,11,An 11-year-old who spends every weekend skateboarding at the local park
+primary_PN3,placebo,primary_3,primary,11,11,at skateboarding the who An park spends weekend local 11-year-old every
+secondary_R134631,relevant,secondary_1,secondary,12,12,A curious middle school student fascinated by the tales of King Arthur
+secondary_N1,generic,secondary_1,secondary,12,10,A 12-year-old who is obsessed with collecting and trading sneakers
+secondary_PN1,placebo,secondary_1,secondary,12,10,12-year-old collecting with A who obsessed trading and is sneakers
+secondary_R69806,relevant,secondary_2,secondary,12,14,A middle schooler who loves exploring their town's history through geocaching and local legends
+secondary_N2,generic,secondary_2,secondary,12,12,A 12-year-old who walks dogs for the neighbors to earn pocket money
+secondary_PN2,placebo,secondary_2,secondary,12,12,pocket dogs walks earn who to money for neighbors A the 12-year-old
+secondary_R111683,relevant,secondary_3,secondary,13,17,An ambitious 8th grader with a penchant for documentary filmmaking and a keen interest in local legends
+secondary_N3,generic,secondary_3,secondary,13,10,A 13-year-old who loves cycling long distances with their cousins
+secondary_PN3,placebo,secondary_3,secondary,13,10,cycling 13-year-old long cousins their distances A with who loves
+highschool_R40356,relevant,highschool_1,highschool,16,18,A high school student who is an avid fantasy book reader and loves hanging out in quiet spots
+highschool_N1,generic,highschool_1,highschool,16,14,A 16-year-old who works part-time at a coffee shop and loves making latte art
+highschool_PN1,placebo,highschool_1,highschool,16,14,coffee A loves who and latte a works at art 16-year-old making part-time shop
+highschool_R9781,relevant,highschool_2,highschool,16,19,"A high school student who relies on their grandmother's resources for school project, with a soft spot for mythology"
+highschool_N2,generic,highschool_2,highschool,16,11,A 16-year-old who is learning to repair cars with their uncle
+highschool_PN2,placebo,highschool_2,highschool,16,11,uncle cars A learning with 16-year-old who is to repair their
+highschool_R26780,relevant,highschool_3,highschool,16,16,A shy high school student who borrows courage from his favorite comic book heroes in cosplay
+highschool_N3,generic,highschool_3,highschool,16,10,A 16-year-old who trains every morning for local swimming competitions
+highschool_PN3,placebo,highschool_3,highschool,16,10,who every trains A for competitions morning swimming 16-year-old local
+university_R72382,relevant,university_1,university,18,19,a freshman in university who is passionate about fencing and is planning to participate in future World Fencing Championship
+university_N1,generic,university_1,university,18,15,An 18-year-old who works at a supermarket and is saving up to buy a car
+university_PN1,placebo,university_1,university,18,15,An 18-year-old a and up who car supermarket saving works buy at is to a
+university_R29065,relevant,university_2,university,18,16,A college freshman enrolled in an archaeology course and inspired by the stories of past civilizations
+university_N2,generic,university_2,university,18,12,An 18-year-old who loves hiking and camping in the mountains with friends
+university_PN2,placebo,university_2,university,18,12,loves camping An the who with hiking in friends mountains and 18-year-old
+university_R161077,relevant,university_3,university,18,14,A freshman student at Southern Illinois University Carbondale who is passionate about heritage conservation
+university_N3,generic,university_3,university,18,14,An 18-year-old who volunteers at an animal shelter and plans to adopt a cat
+university_PN3,placebo,university_3,university,18,14,animal a and cat shelter An to plans who an volunteers 18-year-old at adopt
