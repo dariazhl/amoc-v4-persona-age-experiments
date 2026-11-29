@@ -1,0 +1,49 @@
+tag,arm,pair,regime,age,rewording,source_tag,overlap,added_story_stems,persona_text
+primary_R114691w1,relevant,primary_1,primary,5.0,1,primary_R114691,0.17,,A five-year-old in kindergarten who loves hearing tales of knights and castles
+primary_R114691w2,relevant,primary_1,primary,5.0,2,primary_R114691,0.18,,A kindergarten child whose favorite tales are about knights living in castles
+primary_R114691w3,relevant,primary_1,primary,5.0,3,primary_R114691,0.18,,A little kindergarten pupil who is happiest listening to tales of knights and their castles
+primary_R188617w1,relevant,primary_2,primary,11.0,1,primary_R188617,0.36,,An eleven-year-old who is hooked on the 'Phoebe and Her Unicorn' books
+primary_R188617w2,relevant,primary_2,primary,11.0,2,primary_R188617,0.15,,A child of 11 who reads every 'Phoebe and Her Unicorn' book they can find
+primary_R188617w3,relevant,primary_2,primary,11.0,3,primary_R188617,0.45,,An 11-year-old who never tires of the 'Phoebe and Her Unicorn' comic series
+primary_R183033w1,relevant,primary_3,primary,11.0,1,primary_R183033,0.0,,An inquisitive fifth-grade pupil who enjoys tales about famous people from history
+primary_R183033w2,relevant,primary_3,primary,11.0,2,primary_R183033,0.13,,"A fifth grader, eager and attentive, who likes listening to stories of people from the past"
+primary_R183033w3,relevant,primary_3,primary,11.0,3,primary_R183033,0.5,,"A keen, curious fifth grader who loves learning about historical figures through stories"
+secondary_R134631w1,relevant,secondary_1,secondary,12.0,1,secondary_R134631,0.36,,An inquisitive middle schooler who is captivated by the King Arthur tales
+secondary_R134631w2,relevant,secondary_1,secondary,12.0,2,secondary_R134631,0.33,,A middle school pupil with a deep curiosity about the stories of King Arthur
+secondary_R134631w3,relevant,secondary_1,secondary,12.0,3,secondary_R134631,0.31,,A young middle-school reader who can't get enough of stories about King Arthur
+secondary_R69806w1,relevant,secondary_2,secondary,12.0,1,secondary_R69806,0.4,,A middle school student who enjoys discovering local history by geocaching and learning the town's legends
+secondary_R69806w2,relevant,secondary_2,secondary,12.0,2,secondary_R69806,0.4,,A middle schooler keen on uncovering their hometown's past through geocaching and old local legends
+secondary_R69806w3,relevant,secondary_2,secondary,12.0,3,secondary_R69806,0.33,,A young teen in middle school who explores the history of their town using geocaching and its legends
+secondary_R111683w1,relevant,secondary_3,secondary,13.0,1,secondary_R111683,0.11,,A driven eighth-grade student who loves making documentaries and is very interested in local legends
+secondary_R111683w2,relevant,secondary_3,secondary,13.0,2,secondary_R111683,0.19,,An ambitious 8th-grade pupil who enjoys shooting documentary films and digging into legends from their area
+secondary_R111683w3,relevant,secondary_3,secondary,13.0,3,secondary_R111683,0.29,,A motivated eighth grader drawn to documentary filmmaking and fascinated by the legends of their area
+highschool_R40356w1,relevant,highschool_1,highschool,16,1,highschool_R40356,0.1,,A high schooler who devours fantasy novels and enjoys spending time in peaceful places
+highschool_R40356w2,relevant,highschool_1,highschool,16,2,highschool_R40356,0.21,,A teenager in high school who reads fantasy books constantly and likes quiet corners to relax in
+highschool_R40356w3,relevant,highschool_1,highschool,16,3,highschool_R40356,0.44,,"A high school student, a keen reader of fantasy fiction, who loves calm and quiet places"
+highschool_R9781w1,relevant,highschool_2,highschool,16,1,highschool_R9781,0.33,,A high schooler who uses their grandmother's books for a school project and has a fondness for mythology
+highschool_R9781w2,relevant,highschool_2,highschool,16,2,highschool_R9781,0.12,,A teenager in high school who depends on their grandma's materials for a school assignment and loves myths
+highschool_R9781w3,relevant,highschool_2,highschool,16,3,highschool_R9781,0.54,,"A high school student drawing on their grandmother's resources for a project, with a special liking for mythology"
+highschool_R26780w1,relevant,highschool_3,highschool,16,1,highschool_R26780,0.4,,A timid high schooler who finds courage by cosplaying as his favorite comic book heroes
+highschool_R26780w2,relevant,highschool_3,highschool,16,2,highschool_R26780,0.4,,A shy teenager in high school who gains courage dressing up as the comic heroes he loves
+highschool_R26780w3,relevant,highschool_3,highschool,16,3,highschool_R26780,0.57,,A reserved high school student who draws his courage from cosplaying his favorite comic-book heroes
+university_R72382w1,relevant,university_1,university,18.0,1,university_R72382,0.33,,A first-year university student who loves fencing and hopes to compete in a future World Fencing Championship
+university_R72382w2,relevant,university_1,university,18.0,2,university_R72382,0.36,,A university freshman devoted to fencing who aims to take part in an upcoming World Fencing Championship
+university_R72382w3,relevant,university_1,university,18.0,3,university_R72382,0.24,,"A first-year college student with a passion for fencing, planning to enter the World Fencing Championship one day"
+university_R29065w1,relevant,university_2,university,18.0,1,university_R29065,0.18,,A first-year college student taking an archaeology class and moved by tales of ancient civilizations
+university_R29065w2,relevant,university_2,university,18.0,2,university_R29065,0.38,,A college freshman studying archaeology who is inspired by the history of long-gone civilizations
+university_R29065w3,relevant,university_2,university,18.0,3,university_R29065,0.27,,"A first-year university student in an archaeology course, captivated by stories of earlier civilizations"
+university_R161077w1,relevant,university_3,university,18.0,1,university_R161077,0.43,,A first-year student at Southern Illinois University Carbondale who cares deeply about preserving heritage
+university_R161077w2,relevant,university_3,university,18.0,2,university_R161077,0.21,,A freshman at SIU Carbondale with a strong passion for conserving historic heritage
+university_R161077w3,relevant,university_3,university,18.0,3,university_R161077,0.43,,A first-year Southern Illinois University Carbondale student devoted to protecting cultural heritage
+primary_N1,generic,primary_1,primary,5.0,0,new:primary_1,1.0,,A 5-year-old who loves helping in the garden and watering the flowers
+primary_N2,generic,primary_2,primary,11.0,0,new:primary_2,1.0,,An 11-year-old who loves baking cookies at home with their dad
+primary_N3,generic,primary_3,primary,11.0,0,new:primary_3,1.0,,An 11-year-old who spends every weekend skateboarding at the local park
+secondary_N1,generic,secondary_1,secondary,12.0,0,new:secondary_1,1.0,,A 12-year-old who is obsessed with collecting and trading sneakers
+secondary_N2,generic,secondary_2,secondary,12.0,0,new:secondary_2,1.0,,A 12-year-old who walks dogs for the neighbors to earn pocket money
+secondary_N3,generic,secondary_3,secondary,13.0,0,new:secondary_3,1.0,,A 13-year-old who loves cycling long distances with their cousins
+highschool_N1,generic,highschool_1,highschool,16,0,new:highschool_1,1.0,,A 16-year-old who works part-time at a coffee shop and loves making latte art
+highschool_N2,generic,highschool_2,highschool,16,0,new:highschool_2,1.0,,A 16-year-old who is learning to repair cars with their uncle
+highschool_N3,generic,highschool_3,highschool,16,0,new:highschool_3,1.0,,A 16-year-old who trains every morning for local swimming competitions
+university_N1,generic,university_1,university,18.0,0,new:university_1,1.0,,An 18-year-old who works at a supermarket and is saving up to buy a car
+university_N2,generic,university_2,university,18.0,0,new:university_2,1.0,,An 18-year-old who loves hiking and camping in the mountains with friends
+university_N3,generic,university_3,university,18.0,0,new:university_3,1.0,,An 18-year-old who volunteers at an animal shelter and plans to adopt a cat

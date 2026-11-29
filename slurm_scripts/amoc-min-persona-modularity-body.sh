@@ -23,7 +23,7 @@ export VLLM_WORKER_MULTIPROC_METHOD=spawn
 export HF_HOME="/export/projects/nlp/.cache"
 
 PROJECT_ROOT="/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments"
-CHUNKS_DIR="${PROJECT_ROOT}/personas_dfs/personas_refined_age/chunks_balanced"
+CHUNKS_DIR="${CHUNKS_DIR:-${PROJECT_ROOT}/personas_dfs/personas_refined_age/chunks_balanced}"
 : "${MODEL:?set MODEL in the calling script}"
 : "${TP:?set TP (tensor-parallel size) in the calling script}"
 
