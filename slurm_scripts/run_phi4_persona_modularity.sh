@@ -37,4 +37,5 @@ export MODEL="microsoft/phi-4"
 export TP=1
 export WORKERS="${WORKERS:-16}"
 
-exec bash "/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh"
+# BODY: which body to run (default: the persona-modularity body; slurm_scripts/study2-pool-body.sh for the Study 2 reruns).
+exec bash "${BODY:-/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh}"

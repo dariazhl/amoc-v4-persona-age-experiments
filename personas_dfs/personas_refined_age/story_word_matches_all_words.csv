@@ -1,0 +1,254 @@
+idx,age,matched,regimes,files,in_331_pool,in_study2,persona_text
+122454,,beautiful young,primary,primary_FINAL.csv,False,-,A young child who loves to watch and help the potter create beautiful ceramic pieces
+107604,16,country,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_004.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,A high school student from another country who is inspired by the competition winner's success and seeks their advice
+141105,16,country,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_005.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,I am a curious high school student from Hungary who enjoys researching my country's notable figures and sharing fun facts with my friends.
+51699,16,country,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_002.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,I am a curious high school student from a non-English speaking country interested in studying Romance languages and considering the pathways such studies could offer.
+2317,,country,primary,primary_FINAL.csv,False,-,A child from a remote village in a different country who loves learning about different cultures
+114465,12.0,country,secondary,personas_refined_age/chunks/secondary_000.csv personas_refined_age/chunks/secondary_001.csv personas_refined_age/chunks_balanced/secondary_000.csv personas_refined_age/chunks_balanced/secondary_001.csv personas_refined_age/secondary_FINAL_age_refined.csv secondary_FINAL.csv,True,-,A fellow middle school student from another country who shares their experiences and challenges in expressing empathy
+107780,18.0,country,university,personas_refined_age/chunks/university_001.csv personas_refined_age/chunks_balanced/university_001.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,True,-,"A freshman student of Brock University studying online from her home country, India."
+5343,18.0,country,university,personas_refined_age/chunks/university_000.csv personas_refined_age/chunks_balanced/university_000.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,True,-,A first-year university student who dreams of studying in a foreign country to immerse themselves in a different culture
+71887,18.0,country,university,personas_refined_age/chunks/university_000.csv personas_refined_age/chunks_balanced/university_000.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,True,-,An international student from a non-Christian country who has recently started studying at a Western university.
+11658,,country life young,primary,primary_FINAL.csv,False,-,A young child in a war-torn country whose life has been impacted by the retired military officer's humanitarian work
+70455,16,free,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_002.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,A high school student who relies on the non-profit organization's free internet access to complete their school assignments
+106473,18.0,free,university,personas_refined_age/chunks/university_001.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,False,-,a university student benefiting from the Fees Free policy in New Zealand
+106473,18.0,free,university,personas_refined_age/chunks_balanced/university_001.csv,True,-,A university student benefiting from the Fees Free policy in New Zealand
+17665,16,life,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_000.csv personas_refined_age/chunks_balanced/highschool_000.csv personas_refined_age/highschool_FINAL_age_refined.csv,True,-,A fellow science fair participant with a keen interest in marine life and a rivalry with the high school junior
+29570,16,life,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_001.csv personas_refined_age/chunks_balanced/highschool_001.csv personas_refined_age/highschool_FINAL_age_refined.csv,True,-,A high school student fascinated by how equations and theories apply to real-life constructions
+60945,16,life,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_002.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,A high school student who is curious about military life and seeks to learn about their experiences in the army
+6472,16,life,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_000.csv personas_refined_age/chunks_balanced/highschool_000.csv personas_refined_age/highschool_FINAL_age_refined.csv,True,-,A curious high schooler passionate about marine life and interested in learning about seagrass conservation
+107870,8.0,life,primary,personas_refined_age/chunks/primary_000.csv personas_refined_age/chunks_balanced/primary_000.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,An elementary school student who just started a project on plant life cycles and ecology
+196925,,life,primary,primary_FINAL.csv,False,-,A dyslexic child whose life has been positively impacted by the neuroscientist's research and advocacy
+106089,,life young,primary,primary_FINAL.csv,False,-,A young child who looks up to the chain smoker and wants them to live a long and healthy life
+116272,,life young,primary,primary_FINAL.csv,False,-,"A young child who eagerly awaits the release of each new children's book, excited to see their own classroom experiences come to life"
+155466,,life young,primary,primary_FINAL.csv,False,-,"A young, curious child fascinated by marine life and eager to learn about coral reefs"
+160836,,life young,primary,primary_FINAL.csv,False,-,A young child with a genetic disorder eager to understand how gene editing could potentially improve their quality of life
+197299,16,young,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_007.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,a young Australian female high school student looking for feminist figures for her history project
+92613,16,young,highschool,highschool_FINAL.csv personas_refined_age/chunks/highschool_003.csv personas_refined_age/highschool_FINAL_age_refined.csv,False,-,A high school junior who thrives in creative writing and has won several young authors' awards
+101308,,young,primary,primary_FINAL.csv,False,-,A young child overcoming a stutter with a newfound love for storytelling
+102873,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of having their own pet snake and is eager to learn about responsible ownership
+103065,,young,primary,primary_FINAL.csv,False,-,A young child who is nervous about receiving vaccinations and needs reassurance and support
+103201,,young,primary,primary_FINAL.csv,False,-,A curious and imaginative young child who is always eager to learn new things about chemistry
+105516,,young,primary,primary_FINAL.csv,False,-,A young child who volunteers their time to help their elder sibling pack and ship care packages
+106472,,young,primary,primary_FINAL.csv,False,-,A young child who has undergone multiple MRI scans and loves the engineer's colorful machine designs
+10836,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by different languages and wants to learn from the interpreter
+109567,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of having a pet and looks up to the volunteer as a role model
+110256,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the Christmas village display and loves listening to stories about the little figurines
+112599,,young,primary,primary_FINAL.csv,False,-,A young child who finds joy and laughter in the weatherperson's antics
+113654,8.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who enjoys playing simple and colorful board games with their older sibling
+113678,,young,primary,primary_FINAL.csv,False,-,A curious and imaginative young child who loves to ask questions about numbers and patterns
+114537,,young,primary,primary_FINAL.csv,False,-,A young child who appreciates the doctor's funny bedside manner and happy disposition
+115196,,young,primary,primary_FINAL.csv,False,-,a young child who dreams of becoming a meteorologist
+115219,,young,primary,primary_FINAL.csv,False,-,A young child with cerebral palsy who is working on improving their hand-eye coordination
+115385,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly awaits the mail carrier's arrival and helps shovel the pathway to their mailbox
+115428,,young,primary,primary_FINAL.csv,False,-,"A young child who eagerly awaits breakfast every morning, excited to taste the chef's latest creations"
+116965,,young,primary,primary_FINAL.csv,False,-,A young child in a low-income family who relies on the social worker for medical resources and support
+118139,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly watches the art workshops from their backyard
+119631,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly watches the shelter segments and dreams of adopting a furry friend
+120050,,young,primary,primary_FINAL.csv,False,-,A young child with a vivid imagination and a love for building fairy gardens
+120892,9.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who eagerly looks forward to indulging in cotton candy and popcorn at the concession stand
+12100,,young,primary,primary_FINAL.csv,False,-,A young student participating in educational nature walks organized by the park ranger
+121196,,young,primary,primary_FINAL.csv,False,-,A young child interested in learning about how different foods affect their energy levels
+122303,,young,primary,primary_FINAL.csv,False,-,A young child with dyscalculia who benefits from visual and hands-on learning techniques
+122514,,young,primary,primary_FINAL.csv,False,-,A young child who listens intently to the veteran's stories and draws pictures based on the stories
+122972,,young,primary,primary_FINAL.csv,False,-,A young child who finds solace and distraction from medical procedures through listening to music
+123041,,young,primary,primary_FINAL.csv,False,-,A young child who is inspired by the activist's work and starts their own garden at home
+123245,,young,primary,primary_FINAL.csv,False,-,"A young child who hangs on to her every word, eager to hear stories of their ancestors"
+123425,,young,primary,primary_FINAL.csv,False,-,A young child who admires the woodworking skills and dreams of becoming a woodworker too
+123884,,young,primary,primary_FINAL.csv,False,-,A young child who is enchanted by the beauty and grace of horses and dreams of becoming an equestrian
+124394,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the churchgoer as a role model
+126368,,young,primary,primary_FINAL.csv,False,-,A young child from an underprivileged background who discovers a love for reading through the program
+127108,,young,primary,primary_FINAL.csv,False,-,A young child who brings their injured pet to the veterinarian for care
+127288,,young,primary,primary_FINAL.csv,False,-,A young boy who always joins the reading circles and enjoys storytelling sessions
+128146,,young,primary,primary_FINAL.csv,False,-,"A young child who has struggled with severe asthma and eczema, eagerly participating in clinical trials for the new treatments"
+129912,,young,primary,primary_FINAL.csv,False,-,"A reluctant young reader, attempting to build his interest in reading guided by innovative digital tools"
+130210,,young,primary,primary_FINAL.csv,False,-,A young child who loves playing in the river and is concerned about the disappearing sand
+132956,,young,primary,primary_FINAL.csv,False,-,A young child excited about the new family pet and eager to play and take part in its care
+133084,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who dreams of becoming an RC car racer and looks up to the shop owner as a mentor
+133376,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly visits the dessert shop after school for a sugary reward
+13387,,young,primary,primary_FINAL.csv,False,-,A young child who is learning about the importance of balanced nutrition
+135343,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by balloon animals and dreams of becoming a balloon artist
+135705,,young,primary,primary_FINAL.csv,False,-,A young child who is mesmerized by the stories and dreams of one day becoming a submarine pilot themselves
+136187,,young,primary,primary_FINAL.csv,False,-,"A young child who stops and listens to the street performer every day, dreaming of becoming a Broadway star"
+137215,,young,primary,primary_FINAL.csv,False,-,A young child struggling with anxiety and receiving firsthand support from the implemented mental health program in a pediatric healthcare setting
+137624,,young,primary,primary_FINAL.csv,False,-,A young child from an underprivileged community who dreams of becoming a scientist to solve water crisis
+137783,,young,primary,primary_FINAL.csv,False,-,An enthusiastic young child who adores listening to the enchanting train tales and dreams of becoming an engineer
+138162,,young,primary,primary_FINAL.csv,False,-,A young child who is proud of their heritage and is learning their ancestral language
+139249,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who develops their problem-solving abilities and vocabulary through solving crossword puzzles
+140465,,young,primary,primary_FINAL.csv,False,-,A young child who loves pretending to be a yogi and frequently joins in on the tea parties
+141097,,young,primary,primary_FINAL.csv,False,-,A young child who constantly reminds the project manager of the importance of quality time and being present
+141495,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the Cronulla Sharks mascot and dreams of becoming a professional athlete
+141565,,young,primary,primary_FINAL.csv,False,-,"A fellow young learner who enjoys discovering new knowledge through books, experiments, and hands-on projects"
+14165,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the marathon enthusiast and is inspired to participate in charity runs
+141808,,young,primary,primary_FINAL.csv,False,-,A young child who receives education and medical support from the aid worker's organization
+142315,,young,primary,primary_FINAL.csv,False,-,A young child who is amazed by the vintage action figures and often comes over to play
+142354,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by bugs and constantly asks questions about the natural world
+14281,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming an environmental activist and fighting against mining pollution
+144748,,young,primary,primary_FINAL.csv,False,-,A young child with a hearing impairment discovering the joy of playing the piano through touch and vibrations
+144933,,young,primary,primary_FINAL.csv,False,-,A young child who loves Disney characters and wants a personalized artwork for their bedroom
+145719,,young,primary,primary_FINAL.csv,False,-,A young child eager to learn how to play the ukulele and explore the world of Hawaiian music
+147759,,young,primary,primary_FINAL.csv,False,-,"A grandchild with a picky palate, challenging the chef to create dishes that appeal to young taste buds"
+149543,,young,primary,primary_FINAL.csv,False,-,A young child with mobility limitations who receives assistance from a robot companion during therapy sessions
+150344,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the mediator's calm and composed demeanor
+150690,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming a humanitarian aid worker and following in their footsteps
+152281,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly looks forward to going to school and learning new things
+153377,,young,primary,primary_FINAL.csv,False,-,"A young child who sees the museum curator as a superhero, inspiring them to explore the wonders of the world"
+153629,,young,primary,primary_FINAL.csv,False,-,A young child with hearing loss who is undergoing speech therapy
+154946,,young,primary,primary_FINAL.csv,False,-,A young child who visits her older neighbors to bring them drawings and share stories
+15500,,young,primary,primary_FINAL.csv,False,-,A young child obsessed with pirates and fascinated by tales of shipwrecks
+15516,,young,primary,primary_FINAL.csv,False,-,A young child who has lost everything in a natural disaster and relies on the humanitarian worker for support and hope
+156253,,young,primary,primary_FINAL.csv,False,-,"A young child who collects and cherishes the postcards, dreaming of visiting those places one day"
+156331,,young,primary,primary_FINAL.csv,False,-,"A curious young student fascinated by herpetology, the study of reptiles and amphibians, who just learned about Platyceps atayevi in class."
+156662,,young,primary,primary_FINAL.csv,False,-,A young child who loves playing with and teaching tricks to the energetic Labrador Retriever
+156688,,young,primary,primary_FINAL.csv,False,-,A quirky and imaginative young child who enjoys making short films with their smartphone
+157186,,young,primary,primary_FINAL.csv,False,-,A young child who is learning to regulate their emotions and make effective choices
+159237,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the flight attendant's safety instructions and offers of snacks
+159672,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to learn how to ride a bike and stay safe on the roads
+166644,,young,primary,primary_FINAL.csv,False,-,A young child who is learning about different types of food and enjoys trying new vegan dishes
+167243,,young,primary,primary_FINAL.csv,False,-,A young child who depends on accurate diagnosis and treatment from the radiologist
+167368,,young,primary,primary_FINAL.csv,False,-,A young child who is part of a study on children's response to emotionally expressive robots
+167533,,young,primary,primary_FINAL.csv,False,-,A young child who learns to interact responsibly with dogs and becomes the playmate and source of companionship for the couple's dog
+170375,,young,primary,primary_FINAL.csv,False,-,A young child who believes that dragons are real and constantly draws pictures of them
+170397,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the idea of robots in their living space
+170600,,young,primary,primary_FINAL.csv,False,-,A young child who looks forward to the holiday season and is in awe of the enchanted display
+170972,9.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,"A young child who, after experiencing a traumatic event, finds solace in the firefighters' comforting presence"
+171612,,young,primary,primary_FINAL.csv,False,-,A young grandchild who enjoys listening to bedtime stories and dreams of becoming an author
+172213,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the marine biologist and dreams of becoming a marine biologist themselves
+172307,,young,primary,primary_FINAL.csv,False,-,A young student who often comes over to borrow books and asks for recommendations for their school projects
+173431,,young,primary,primary_FINAL.csv,False,-,A young child with Type 1 diabetes who receives ongoing care from the pediatric endocrinologist and relies on their expertise to manage their condition
+174184,,young,primary,primary_FINAL.csv,False,-,A young child who listens with wide-eyed wonder and learns about history and resilience from their stories
+176940,,young,primary,primary_FINAL.csv,False,-,A young child who has developed a love for nature and follows in their footsteps by picking up trash in the park
+176974,,young,primary,primary_FINAL.csv,False,-,A young child who loves exploring and playing in different playgrounds
+178392,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who looks up to the basketball team captain and wants to learn math
+178990,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly awaits each new episode and dreams of being a character in the animated series
+179600,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the janitor's mop and bucket and considers them a superhero
+180188,,young,primary,primary_FINAL.csv,False,-,A young child who is captivated by the fire performer's performance and dreams of becoming an entertainer
+180497,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming an actor and sees the nurse as an inspiration
+180603,,young,primary,primary_FINAL.csv,False,-,A young child receiving their first cochlear implant and learning to navigate the world of sound
+181084,,young,primary,primary_FINAL.csv,False,-,A fellow child who has already excelled in yoga and invites the young child to join a kids yoga club
+18128,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming a horse owner and seeks advice on starting horseback riding lessons
+181390,,young,primary,primary_FINAL.csv,False,-,"A young, imaginative child who sees the game developer as a hero and role model"
+182053,,young,primary,primary_FINAL.csv,False,-,"A young student fascinated by Viking folklore and history, using the author's work as a reference for a school project"
+182307,,young,primary,primary_FINAL.csv,False,-,"A young, energetic child who is beginning to explore educational apps and games on a tablet"
+182363,,young,primary,primary_FINAL.csv,False,-,"A young child fascinated by space exploration, constantly asking questions about the materials used in rockets and satellites"
+182995,,young,primary,primary_FINAL.csv,False,-,A gifted child prodigy who displays exceptional musical abilities at a young age
+183462,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to learn how to train their new puppy
+184388,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly awaits the retired baker's delicious pancakes
+185398,,young,primary,primary_FINAL.csv,False,-,A young child who is intrigued by their relative's knowledge of herbal remedies for common pet ailments
+187658,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by germs and loves to learn about handwashing and hygiene
+18783,,young,primary,primary_FINAL.csv,False,-,A young child who looks forward to visiting the store and receiving stickers from the staff
+189395,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the process of growing their own food and looks up to the organic farmer as a mentor
+190032,,young,primary,primary_FINAL.csv,False,-,"A young child with a severe stutter, seeking guidance and therapy to improve communication"
+190843,,young,primary,primary_FINAL.csv,False,-,A young child fascinated by the night sky and eager to learn more about the universe
+191386,,young,primary,primary_FINAL.csv,False,-,A young child who watches in awe as the junior ice resurfacer operator meticulously smooths the ice before a skating event
+192059,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to learn and excited to be part of language-learning programs
+192540,,young,primary,primary_FINAL.csv,False,-,A young grandchild fascinated by the colors and shapes of the different flowers in the garden
+193337,,young,primary,primary_FINAL.csv,False,-,A young child who idolizes the baseball photographer and dreams of becoming a professional photographer in the future
+193704,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child who dreams of becoming a zookeeper and loves learning about different animals
+194842,,young,primary,primary_FINAL.csv,False,-,A young student learning about Nelson Mandela's legacy and the fight against apartheid
+196538,,young,primary,primary_FINAL.csv,False,-,A young child fascinated by the beekeeping process and eager to learn from the beekeeper
+197204,,young,primary,primary_FINAL.csv,False,-,"A young child who trusts and feels comfortable with their pediatrician, seeing them as a source of comfort and support"
+197331,,young,primary,primary_FINAL.csv,False,-,A young child who relies on the caregiver for their daily needs and finds comfort in their presence
+197462,,young,primary,primary_FINAL.csv,False,-,A young child who is inspired by the pet groomer's love for animals and dreams of becoming a veterinarian
+197774,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly awaits the toy reviewer's latest video to discover new toys to add to their collection
+198306,,young,primary,primary_FINAL.csv,False,-,A young child struggling with emotional trauma who finds solace in imaginary play
+198541,,young,primary,primary_FINAL.csv,False,-,A young girl who loves storytelling but struggles with reading comprehension
+199065,,young,primary,primary_FINAL.csv,False,-,A young child who requires a medical device and looks up to the technician as a hero
+199318,,young,primary,primary_FINAL.csv,False,-,A traveler's young child who finds comfort in the air traffic controller's reassuring voice over the intercom
+2124,,young,primary,primary_FINAL.csv,False,-,A young child who prefers playtime over watching TV or movies
+21416,,young,primary,primary_FINAL.csv,False,-,A young child fascinated by Disney movies and loves to hear stories from their collection
+22081,,young,primary,primary_FINAL.csv,False,-,A young child who becomes captivated by the immersive sound design in animated films
+23401,,young,primary,primary_FINAL.csv,False,-,A young child who is both terrified and fascinated by the special effects makeup artist's creations
+26457,,young,primary,primary_FINAL.csv,False,-,A young child who is mesmerized by the squirrel's performances and dreams of training their own animal
+27977,,young,primary,primary_FINAL.csv,False,-,A classmate of the young girl who also participates in the organization's reading programs and forms a reading club with her
+29900,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to learn about military history and heroes
+3043,,young,primary,primary_FINAL.csv,False,-,A young child who looks forward to their visits and sees them as a source of love and wisdom
+31340,,young,primary,primary_FINAL.csv,False,-,"A young child enrolled in a language immersion program, providing valuable firsthand insights for their research"
+31665,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the dentist as a superhero who saves their teeth
+33250,,young,primary,primary_FINAL.csv,False,-,"A young child with a speech delay, struggling to communicate in both English and Spanish"
+35033,9.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A young child with a thirst for knowledge and a love for bedtime stories
+35522,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by toys and loves hearing stories about the history of Hector toys
+37289,,young,primary,primary_FINAL.csv,False,-,A young child who loves dressing up their cat in adorable costumes and creating imaginative stories
+37833,,young,primary,primary_FINAL.csv,False,-,A young child with dental anxiety who requires gentle and precise medication administration
+3888,,young,primary,primary_FINAL.csv,False,-,A young student who dreams of becoming a firefighter and carries around a toy firetruck everywhere
+39377,,young,primary,primary_FINAL.csv,False,-,A young child living next door who often visits to play Nintendo games together
+39574,,young,primary,primary_FINAL.csv,False,-,A young child who loves solving math problems and looks up to the accountant as a math role model
+39710,,young,primary,primary_FINAL.csv,False,-,A young child with a rare eye condition who looks up to the visually impaired individual and finds comfort in their shared experiences
+39734,,young,primary,primary_FINAL.csv,False,-,A young child with cerebral palsy who is determined to learn how to walk independently
+39935,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by birds and butterflies and eagerly helps in creating the backyard haven
+40057,,young,primary,primary_FINAL.csv,False,-,A young nephew who has just discovered the joy of reading and seeks book recommendations from their librarian aunt
+41855,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming a race car driver like Chase Briscoe
+43165,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by science experiments and loves to help with DIY projects
+47097,,young,primary,primary_FINAL.csv,False,-,A curious young child who eagerly listens to stories about magical plants
+47760,,young,primary,primary_FINAL.csv,False,-,A young child who idolizes the Border Collie handler and dreams of becoming a herder themselves
+47824,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly awaits the storytelling events and sees the retired librarian as their favorite storyteller
+47972,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming a professional snowmobiler and is just starting to learn how to ride
+4975,,young,primary,primary_FINAL.csv,False,-,A young niece who is just starting to develop an interest in reading and writing poetry
+49903,,young,primary,primary_FINAL.csv,False,-,A young child who has limited access to technology and dreams of exploring the digital world
+50272,,young,primary,primary_FINAL.csv,False,-,A young child with a speech delay who benefits from using visual aids to support communication
+5176,,young,primary,primary_FINAL.csv,False,-,A young student who is inspired by the activist's message and starts a school recycling program
+5331,,young,primary,primary_FINAL.csv,False,-,A young child who constantly observes the older sibling's responsible behavior and tries to emulate it
+53415,,young,primary,primary_FINAL.csv,False,-,A young child who just received their first bike and looks up to the retired cyclist as a mentor
+53702,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the construction worker and dreams of becoming an architect one day
+54271,,young,primary,primary_FINAL.csv,False,-,A young child who looks up to the muralist and finds inspiration in their colorful creations
+57052,,young,primary,primary_FINAL.csv,False,-,A young child with dietary restrictions seeking guidance on incorporating organic foods
+59191,,young,primary,primary_FINAL.csv,False,-,A young child who attends the fire safety training sessions with their school
+59270,,young,primary,primary_FINAL.csv,False,-,A young child who loves playing fetch and taking long walks with their furry companion
+61203,,young,primary,primary_FINAL.csv,False,-,A young child who is curious and eager to learn about their Catholic faith
+61632,,young,primary,primary_FINAL.csv,False,-,"Another young child of Chinese heritage living in China, who can help the child practice their Mandarin skills and learn more about Chinese culture"
+61832,,young,primary,primary_FINAL.csv,False,-,"A young child with a fear of eye exams, in need of a caring and patient optometrist"
+61857,,young,primary,primary_FINAL.csv,False,-,A curious and eager young student who hangs onto their elder's every word
+64525,,young,primary,primary_FINAL.csv,False,-,A young child who loves sweets and is hesitant to visit the dentist
+65786,,young,primary,primary_FINAL.csv,False,-,A young child who relies on the refugee's stories to understand their own family's journey
+66480,,young,primary,primary_FINAL.csv,False,-,A young student who writes about their daily school experiences and seeks advice on various subjects
+66975,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to have their first pet and is interested in getting a hamster
+67165,,young,primary,primary_FINAL.csv,False,-,A young child with a budding talent for drawing and creating unique clothing designs
+67170,,young,primary,primary_FINAL.csv,False,-,A young child who is educated about the importance of reducing carbon emissions through sustainable transportation
+67380,,young,primary,primary_FINAL.csv,False,-,A young child captivated by the stories of Hindu deities and eager to learn more
+67701,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,"A young child with a vivid imagination and a love for all things sweet, who eagerly awaits each birthday cake creation"
+67805,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to learn the accordion and dance to the lively Zydeco tunes
+69715,,young,primary,primary_FINAL.csv,False,-,A young child who accidentally ingested a household cleaning product and requires immediate medical attention
+7016,,young,primary,primary_FINAL.csv,False,-,A young child who provides feedback and suggestions on playability and fun factor of the toys
+70199,,young,primary,primary_FINAL.csv,False,-,A young learner who becomes engaged and motivated through educational games
+70526,,young,primary,primary_FINAL.csv,False,-,A young child fascinated by the tales of mountains and dreams of becoming a mountaineer
+70724,,young,primary,primary_FINAL.csv,False,-,A young student who looks forward to garden club meetings for the delicious homemade snacks
+70791,,young,primary,primary_FINAL.csv,False,-,A young child with a physical disability who looks up to the Paralympic athlete as a role model and draws inspiration to participate in adapted sports
+71102,,young,primary,primary_FINAL.csv,False,-,"A young student with a passion for arts and crafts, who wants to start an after-school club"
+71305,,young,primary,primary_FINAL.csv,False,-,A young child who has benefited from innovative hearing aids and is now thriving in school
+71407,,young,primary,primary_FINAL.csv,False,-,A young child who eagerly watches every video and wishes to be featured in one
+71619,,young,primary,primary_FINAL.csv,False,-,A young indigenous child eager to learn and participate in cultural ceremonies
+72870,,young,primary,primary_FINAL.csv,False,-,A young child who is just starting to develop a love for books and reading
+73610,,young,primary,primary_FINAL.csv,False,-,A young child with a sweet tooth who always looks forward to getting an ice cream from the van
+73694,,young,primary,primary_FINAL.csv,False,-,A young child who is learning about different animal species and their habitats
+73898,,young,primary,primary_FINAL.csv,False,-,"A young child eager to learn about different cultures, often visiting to hear stories and try Indian dishes"
+75089,,young,primary,primary_FINAL.csv,False,-,A young child in the neighborhood who admires the tailgate party host and dreams of becoming a Vikings player
+75279,,young,primary,primary_FINAL.csv,False,-,A young child who is encouraged to explore and learn through educational television programs
+7664,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of becoming a pilot and looks up to the calm and collected pilot as a role model
+77093,,young,primary,primary_FINAL.csv,False,-,A group of young kids who practice breakdancing and often put on impromptu performances in the park
+79323,,young,primary,primary_FINAL.csv,False,-,A young child who loves playing with dollhouses and wants to learn more about architecture
+80307,,young,primary,primary_FINAL.csv,False,-,"A young student with a natural talent for music, eager to learn and participate in music class"
+81726,,young,primary,primary_FINAL.csv,False,-,A young child who is excited to learn about and observe the different animals that visit the oasis
+82550,,young,primary,primary_FINAL.csv,False,-,A young student who is introduced to the magic of books through the book collector's collection
+82925,10.0,young,primary,personas_refined_age/chunks/primary_001.csv personas_refined_age/chunks_balanced/primary_001.csv personas_refined_age/primary_FINAL_age_refined.csv primary_FINAL.csv,True,-,A curious young child who spends weekends tinkering with toy cars and dreams of becoming a mechanic
+82929,,young,primary,primary_FINAL.csv,False,-,A young child who is fascinated by the intricate details of the vintage model trains
+83677,,young,primary,primary_FINAL.csv,False,-,"A young child with a congenital hand deformity, seeking guidance and support from the occupational therapist"
+86430,,young,primary,primary_FINAL.csv,False,-,A young child who loves to dress up and perform silly skits for their family
+86692,,young,primary,primary_FINAL.csv,False,-,A young child with a learning disability whose experiences help shape their understanding of individual differences in learning
+87059,,young,primary,primary_FINAL.csv,False,-,A young child who has developed a deep bond with one of the livestock animals and considers it their best friend
+87612,,young,primary,primary_FINAL.csv,False,-,A young child who desires a game room that transports them to a magical fantasy world
+87624,,young,primary,primary_FINAL.csv,False,-,A young child who dreams of being a roller coaster designer and asks the ride operator endless questions about the rides
+88498,,young,primary,primary_FINAL.csv,False,-,A young child who constantly asks for new toys and clothes
+9136,,young,primary,primary_FINAL.csv,False,-,A young student who is eager to explore books featuring diverse characters and cultures
+92103,,young,primary,primary_FINAL.csv,False,-,A young child who looks forward to the nurse's visits for a cookie and a comforting chat
+92806,,young,primary,primary_FINAL.csv,False,-,A young child who received a prosthetic limb and is now able to walk and play
+92877,,young,primary,primary_FINAL.csv,False,-,A young child who has experienced abuse and relies on the pediatrician and psychologist for support
+9379,,young,primary,primary_FINAL.csv,False,-,"A grandchild who, despite their young age, shows a keen interest in reading and discussing Shakespeare"
+94107,,young,primary,primary_FINAL.csv,False,-,A young couple who recently moved into the area and attend the librarian's storytime sessions with their toddler
+94380,,young,primary,primary_FINAL.csv,False,-,A group of young Maasai children eager to hear stories and learn about their heritage
+94732,,young,primary,primary_FINAL.csv,False,-,A young reader who owns every book written by the children's book author
+96475,,young,primary,primary_FINAL.csv,False,-,A young child who is eager to help in the kitchen and learn about different types of ingredients
+989,,young,primary,primary_FINAL.csv,False,-,A young child who has experienced traumatic events and receives counseling from the psychologist in collaboration with the humanitarian aid worker
+99491,,young,primary,primary_FINAL.csv,False,-,A young child who can't resist the aroma of popcorn and often pops by for a snack
+99935,,young,primary,primary_FINAL.csv,False,-,A young child struggling with reading comprehension and in need of personalized strategies
+21547,18.0,young,university,personas_refined_age/chunks/university_001.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,False,-,"a young Japanese university student studying abroad who is a fan of Haruka Ito and her dog, Chobi"
+21547,18.0,young,university,personas_refined_age/chunks_balanced/university_001.csv,True,-,A young Japanese university student studying abroad who is a fan of Haruka Ito and her dog
+23314,18.0,young,university,personas_refined_age/chunks/university_001.csv personas_refined_age/chunks_balanced/university_001.csv personas_refined_age/university_FINAL_age_refined.csv university_FINAL.csv,True,-,"a young, aspiring Korean actor currently studying at the same Chung-Ang University, Department of Theater and Film, that Nam Gi-ae attended."

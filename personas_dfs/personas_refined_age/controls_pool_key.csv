@@ -1,0 +1,31 @@
+tag,arm,pair,regime,age,words,persona_text
+primary_R114691,relevant,primary_1,primary,5,9,A kindergartener who enjoys stories about knights and castles
+primary_G190020,generic,primary_1,primary,5,5,Inquisitive 5 year old child
+primary_P190020,placebo,primary_1,primary,5,5,year 5 Inquisitive child old
+primary_R166888,relevant,primary_2,primary,8,15,An imaginative elementary school student with a pet iguana and a love for adventure stories
+primary_G59699,generic,primary_2,primary,8,15,An 8-year-old Sudanese child who received healthcare from the EMERGENCY Peadiatric Clinic in Port Sudan.
+primary_P59699,placebo,primary_2,primary,8,15,EMERGENCY Clinic Sudan in An 8-year-old Peadiatric Sudanese child received Port who healthcare from the
+primary_R188617,relevant,primary_3,primary,11,14,An 11-year-old kid who can't get enough of the 'Phoebe and Her Unicorn' series.
+primary_G37956,generic,primary_3,primary,11,14,A compassionate student who volunteers to disinfect the classroom to protect the child's health
+primary_P37956,placebo,primary_3,primary,11,14,A to health classroom disinfect who student protect the to child's the compassionate volunteers
+secondary_R111683,relevant,secondary_4,secondary,13,17,An ambitious 8th grader with a penchant for documentary filmmaking and a keen interest in local legends
+secondary_G8382,generic,secondary_4,secondary,13,20,a 13-year-old middle school student who is neither particularly interested in poetry nor deeply versed on who Annelyse Gelman is.
+secondary_P8382,placebo,secondary_4,secondary,13,20,nor student school interested middle Annelyse is who neither on in deeply is poetry Gelman a 13-year-old particularly who versed
+secondary_R134631,relevant,secondary_5,secondary,12,12,A curious middle school student fascinated by the tales of King Arthur
+secondary_G85360,generic,secondary_5,secondary,12,12,A middle school student working on a school project about mystery novels
+secondary_P85360,placebo,secondary_5,secondary,12,12,on about a novels working mystery A middle school project school student
+secondary_R148450,relevant,secondary_6,secondary,12,16,A shy but imaginative middle schooler who is looking for a captivating adventure novel to read
+secondary_G23313,generic,secondary_6,secondary,12,16,A middle school student seeking guidance on how to improve their computer skills for school assignments
+secondary_P23313,placebo,secondary_6,secondary,12,16,school school for on how A assignments seeking their student skills guidance to middle computer improve
+secondary_R69806,relevant,secondary_7,secondary,12,14,A middle schooler who loves exploring their town's history through geocaching and local legends
+secondary_G198636,generic,secondary_7,secondary,12,14,A curious and enthusiastic group of middle school students eager to learn through gaming
+secondary_P198636,placebo,secondary_7,secondary,12,14,learn to of students curious middle eager school gaming A through enthusiastic and group
+highschool_R26780,relevant,highschool_8,highschool,16,16,A shy high school student who borrows courage from his favorite comic book heroes in cosplay
+highschool_G47363,generic,highschool_8,highschool,16,16,A high school student who is involved in multiple extracurricular activities and rarely sees their parent
+highschool_P47363,placebo,highschool_8,highschool,16,16,A high is in activities school their involved extracurricular student parent who multiple and sees rarely
+highschool_R40356,relevant,highschool_9,highschool,16,18,A high school student who is an avid fantasy book reader and loves hanging out in quiet spots
+highschool_G39911,generic,highschool_9,highschool,16,18,"A high school student with passion for digital art, looking for channels to learn and improve their skills"
+highschool_P39911,placebo,highschool_9,highschool,16,18,"learn and for skills high channels art, with A to improve passion their looking digital student for school"
+highschool_R9781,relevant,highschool_10,highschool,16,19,"A high school student who relies on their grandmother's resources for school project, with a soft spot for mythology"
+highschool_G47067,generic,highschool_10,highschool,16,19,a Cedar Brook high school student who is stressed out over grades and in desperate need of a tutor
+highschool_P47067,placebo,highschool_10,highschool,16,19,Brook and need who over student is desperate a stressed out a of grades tutor school high Cedar in

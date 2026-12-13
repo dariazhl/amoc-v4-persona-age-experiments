@@ -1,7 +1,7 @@
 """Control set 2: relevant vs NON-EDUCATIONAL generic vs placebo.
 
-Same 12 matched pairs and the same 12 knight-relevant personas (R) as
-build_controls.py, but the generic arm (G) is a persona that is not about
+The 12 knight-relevant personas (R) come from screen_controls.py (SELECTED, looked up in
+the persona pool), the same as in build_controls.py, but the generic arm (G) is a persona that is not about
 school at all: same age as its relevant partner, interests unrelated to the
 knight story (wording 1 of NONEDU in build_reworded.py). The placebo (P) is
 that generic text with its words in random order (fixed seed), as before.
@@ -21,6 +21,7 @@ import os
 import random
 
 from build_reworded import NONEDU, school_in, stems_in
+from screen_controls import relevant_personas
 
 H = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(H, "chunks_controls_noedu")
@@ -28,13 +29,10 @@ OUT_KEY = os.path.join(H, "controls_noedu_key.csv")
 
 
 def main():
-    old = list(csv.DictReader(open(os.path.join(H, "controls_key.csv"))))
     rng = random.Random(0)
     os.makedirs(OUT_DIR, exist_ok=True)
     key, by_regime = [], {}
-    for r in old:
-        if r["arm"] != "relevant":
-            continue
+    for r in relevant_personas():
         reg, pair, age = r["regime"], r["pair"], int(float(r["age"]))
         n = pair.rsplit("_", 1)[1]
         gen = NONEDU[pair][0]

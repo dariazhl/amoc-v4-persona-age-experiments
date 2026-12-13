@@ -1,6 +1,6 @@
 """Robustness check: reworded relevant personas vs NON-EDUCATIONAL generic personas.
 
-Relevant (R): the 12 knight-relevant control personas (controls_key.csv), each
+Relevant (R): the 12 knight-relevant control personas (screen_controls.py, SELECTED), each
     reworded 3 ways. A rewording keeps the persona's content and age and
     changes its wording: the mirror of the placebo, which keeps the words and
     destroys the meaning (Beck et al., EACL 2024).
@@ -25,7 +25,7 @@ Tags: relevant  <regime>_<source idx>w<k>   e.g. primary_R114691w2
                                             the key: shared by all 3 rewordings)
 
 Checks (the script stops if one fails)
-    - every relevant persona in controls_key.csv has exactly 3 rewordings,
+    - every relevant persona (screen_controls.py, SELECTED) has exactly 3 rewordings,
       every pair has exactly 3 generic wordings
     - a relevant rewording adds no knight-story stem its original lacks
     - a generic persona contains no knight-story stem and no school word
@@ -39,8 +39,9 @@ import csv
 import os
 import re
 
+from screen_controls import relevant_personas
+
 HERE = os.path.dirname(os.path.abspath(__file__))
-KEY = os.path.join(HERE, "controls_key.csv")
 OUT_DIR = os.path.join(HERE, "chunks_reworded")
 OUT_KEY = os.path.join(HERE, "reworded_key.csv")
 
@@ -214,7 +215,7 @@ def states_age(text, age):
 
 
 def main():
-    key = {r["tag"]: r for r in csv.DictReader(open(KEY))}
+    key = {r["tag"]: r for r in relevant_personas()}
     rel = {t for t, r in key.items() if r["arm"] == "relevant"}
     assert set(REWORDINGS) == rel, f"relevant missing/extra: {rel ^ set(REWORDINGS)}"
     pairs = {r["pair"]: r for r in key.values() if r["arm"] == "relevant"}

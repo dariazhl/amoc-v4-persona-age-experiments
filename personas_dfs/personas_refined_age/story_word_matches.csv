@@ -1,0 +1,15 @@
+idx,age,matched,relevant,regimes,files,in_331_pool,in_study2,persona_text
+148450,12.0,adventure novel,True,secondary,chunks_balanced/secondary_000.csv,True,-,A shy but imaginative middle schooler who is looking for a captivating adventure novel to read
+166888,8.0,adventure stories,True,primary,chunks_balanced/primary_000.csv,True,-,An imaginative elementary school student with a pet iguana and a love for adventure stories
+134631,12.0,arthur king,True,secondary,chunks_balanced/secondary_000.csv,True,R,A curious middle school student fascinated by the tales of King Arthur
+114691,5.0,castles knights,True,primary,chunks_balanced/primary_000.csv,True,R,A kindergartener who enjoys stories about knights and castles
+114465,12.0,country,False,secondary,chunks_balanced/secondary_000.csv chunks_balanced/secondary_001.csv,True,-,A fellow middle school student from another country who shares their experiences and challenges in expressing empathy
+107780,18.0,country,False,university,chunks_balanced/university_001.csv,True,-,"A freshman student of Brock University studying online from her home country, India."
+5343,18.0,country,False,university,chunks_balanced/university_000.csv,True,-,A first-year university student who dreams of studying in a foreign country to immerse themselves in a different culture
+71887,18.0,country,False,university,chunks_balanced/university_000.csv,True,-,An international student from a non-Christian country who has recently started studying at a Western university.
+40356,16,fantasy,True,highschool,chunks_balanced/highschool_001.csv,True,R,A high school student who is an avid fantasy book reader and loves hanging out in quiet spots
+26780,16,heroes,True,highschool,chunks_balanced/highschool_000.csv,True,R,A shy high school student who borrows courage from his favorite comic book heroes in cosplay
+111683,13.0,legends,True,secondary,chunks_balanced/secondary_001.csv,True,R,An ambitious 8th grader with a penchant for documentary filmmaking and a keen interest in local legends
+69806,12.0,legends,True,secondary,chunks_balanced/secondary_001.csv,True,R,A middle schooler who loves exploring their town's history through geocaching and local legends
+9781,16,mythology,True,highschool,chunks_balanced/highschool_000.csv,True,R,"A high school student who relies on their grandmother's resources for school project, with a soft spot for mythology"
+188617,11.0,unicorn,True,primary,chunks_balanced/primary_000.csv,True,R,An 11-year-old kid who can't get enough of the 'Phoebe and Her Unicorn' series.

@@ -33,4 +33,5 @@ export HF_HUB_CACHE="/export/projects/nlp/.cache/hub"
 export HF_HUB_OFFLINE=1
 export VLLM_EXTRA_ARGS='--default-chat-template-kwargs {"enable_thinking":false}'
 
-exec bash "/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh"
+# BODY: which body to run (default: the persona-modularity body; slurm_scripts/study2-pool-body.sh for the Study 2 reruns).
+exec bash "${BODY:-/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh}"

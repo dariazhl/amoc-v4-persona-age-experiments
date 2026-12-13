@@ -31,4 +31,5 @@ export HF_HUB_OFFLINE=1
 #     pip install --target /export/projects/nlp/daria_pyoverlay "transformers>=5.5"
 export PYTHON_OVERLAY="${PYTHON_OVERLAY:-/export/projects/nlp/daria_pyoverlay}"
 
-exec bash "/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh"
+# BODY: which body to run (default: the persona-modularity body; slurm_scripts/study2-pool-body.sh for the Study 2 reruns).
+exec bash "${BODY:-/export/home/acs/stud/a/ana_daria.zahaleanu/to_transfer/amoc-v4-persona-age-experiments/slurm_scripts/amoc-min-persona-modularity-body.sh}"

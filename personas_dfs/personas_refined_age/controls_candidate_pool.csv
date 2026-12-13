@@ -1,0 +1,332 @@
+regime,file,row,idx,age,words,in_80,keyword_hit,keywords,selected,pair,persona_text
+highschool,highschool_000.csv,0,28772,16,15,True,False,,-,,A high school student who is just beginning to discover the complexity of post-modernist literature
+highschool,highschool_000.csv,1,11248,16,30,True,False,,-,,A 16-year-old high school student in New Zealand who is passionate about learning the Maori culture and has been assigned to write an essay about a significant figure within it.
+highschool,highschool_000.csv,2,15248,16,12,True,False,,-,,A high school student researching African American history for a school project
+highschool,highschool_000.csv,3,16829,16,22,True,False,,-,,A high school student interested in pursuing a career in data science and seeking guidance on building a strong foundation in mathematics
+highschool,highschool_000.csv,4,1524,17,12,True,False,,-,,a 17-year-old high school student doing a paper for a history class
+highschool,highschool_000.csv,5,1835,16,14,True,False,,-,,A high school senior passionate about social work and considering a career in nursing
+highschool,highschool_000.csv,6,4066,16,14,True,False,,-,,A high school student who is an eSports competitor and considers retro games antiquated
+highschool,highschool_000.csv,7,17067,16,18,True,False,,-,,A high school student inspired by the journalist's articles who starts a voter education club at their school
+highschool,highschool_000.csv,8,6257,16,11,True,False,,-,,A high school student who is struggling with his history studies
+highschool,highschool_000.csv,9,6472,16,15,True,False,,-,,A curious high schooler passionate about marine life and interested in learning about seagrass conservation
+highschool,highschool_000.csv,10,6842,16,18,False,False,,-,,"A high school student interested in pursuing a career in architecture, who seeks guidance from the engineering student"
+highschool,highschool_000.csv,11,6935,16,13,False,False,,-,,a bored high school student who is forced to do his English assignments.
+highschool,highschool_000.csv,12,7439,16,16,False,False,,-,,A high school student fascinated by artificial intelligence and eager to follow in their grandparent's footsteps
+highschool,highschool_000.csv,13,8043,16,11,False,False,,-,,a current high school student who struggles understanding older movie references
+highschool,highschool_000.csv,14,8412,16,16,False,False,,-,,A high school student struggling with remote learning and in need of extra support and guidance
+highschool,highschool_000.csv,15,8843,16,11,False,False,,-,,A high school student struggling with understanding Newton's laws of motion
+highschool,highschool_000.csv,16,9146,16,12,False,False,,-,,A high school student starting to face the challenges of peer influence
+highschool,highschool_000.csv,17,9274,16,15,False,False,,-,,A high school student seeking guidance on career paths in the field of mental health
+highschool,highschool_000.csv,18,9781,16,19,False,True,myth,R,highschool_2,"A high school student who relies on their grandmother's resources for school project, with a soft spot for mythology"
+highschool,highschool_000.csv,19,11093,16,18,False,False,,-,,a curious high school student who only knows the basic concepts of atomic and molecular structures and behaviors.
+highschool,highschool_000.csv,20,11102,16,13,False,False,,-,,"Elin Williams, a high school student interested in pursuing a career in epidemiology"
+highschool,highschool_000.csv,21,11194,16,19,False,False,,-,,A younger sister who is also a high school student and finds the personalized learning experience challenging and overwhelming
+highschool,highschool_000.csv,22,11926,16,17,False,False,,-,,A high school student who admires the content creator's visually appealing infographics and shares them with friends
+highschool,highschool_000.csv,23,14597,16,14,False,False,,-,,"A high school student interested in coding, seeking guidance on getting started with OpenCV"
+highschool,highschool_000.csv,24,14643,16,16,False,False,,-,,A high school student who is torn between joining a gang for protection and pursuing education
+highschool,highschool_000.csv,25,14656,16,21,False,False,,-,,A high school senior who was initially disinterested in math but became motivated after experiencing the math teacher's unique teaching methods
+highschool,highschool_000.csv,26,15064,16,8,False,False,,-,,a high school student who barely passed biology
+highschool,highschool_000.csv,27,15258,16,19,False,False,,-,,"A high school student who often asks their classmate for math help, as they share the same bus route"
+highschool,highschool_000.csv,28,16213,16,13,False,False,,-,,A high school student exploring their own cultural identity through the exhibited art
+highschool,highschool_000.csv,29,17200,16,11,False,False,,-,,A tenacious high school student researching for his history project eagerly
+highschool,highschool_000.csv,30,17482,16,15,False,False,,-,,A curious and determined high school student who aspires to become a white hat hacker
+highschool,highschool_000.csv,31,17665,16,20,False,False,,-,,A fellow science fair participant with a keen interest in marine life and a rivalry with the high school junior
+highschool,highschool_000.csv,32,17688,16,13,False,False,,-,,A high school student passionate about creating their own video games using XNA
+highschool,highschool_000.csv,33,18211,16,16,False,False,,-,,A high school student who finds science classes boring but gets excited about learning through comedy
+highschool,highschool_000.csv,34,22234,16,16,False,False,,G,highschool_1,"A high school student with a passion for astronomy, looking for reliable sources to learn from"
+highschool,highschool_000.csv,35,22378,16,15,False,False,,-,,A curious high school student eager to learn about the historical significance of each item
+highschool,highschool_000.csv,36,23635,16,17,False,False,,G,highschool_2,A high school student who relies on these videos to understand and excel in their chemistry class
+highschool,highschool_000.csv,37,26439,16,22,False,False,,-,,"A high school student passionate about theater, who benefits from the politician's advocacy by having access to better production equipment and facilities"
+highschool,highschool_000.csv,38,26780,16,16,False,True,hero,R,highschool_3,A shy high school student who borrows courage from his favorite comic book heroes in cosplay
+highschool,highschool_000.csv,39,27011,16,16,False,False,,-,,"A high school junior with a natural flair for writing, aiming for a career in law"
+highschool,highschool_000.csv,40,27287,16,18,False,False,,-,,A high school student interested in pursuing women's studies and seeks guidance on how to navigate the field
+highschool,highschool_000.csv,41,27925,16,16,False,False,,-,,A high school senior who leads the peer support group and aspires to become a psychologist
+highschool,highschool_000.csv,42,28137,16,15,False,False,,-,,"A high school sophomore interested in both biology and math, benefiting from the interdisciplinary lessons"
+highschool,highschool_000.csv,43,28656,16,13,False,False,,-,,A high school senior who aims for a Green Peace internship after graduation
+highschool,highschool_000.csv,44,28768,16,12,False,False,,G,highschool_3,A high school senior struggling with calculus but excelling in creative arts
+highschool,highschool_000.csv,45,1365,16,9,False,False,,-,,a high school student from El Cerrito High School
+highschool,highschool_000.csv,46,1472,16,15,False,False,,-,,A high school student determined to follow in their sibling's footsteps and get into Harvard
+highschool,highschool_000.csv,47,790,16,15,False,False,,-,,A high school student aiming to follow in their grandparent's footsteps by studying library science
+highschool,highschool_000.csv,48,6256,16,16,False,False,,-,,A friendly and outgoing American high school student who offers language practice and cultural immersion opportunities
+highschool,highschool_000.csv,49,18511,16,16,False,False,,-,,A high school student eager to explore different subjects and learn from the persona's podcast recommendations
+highschool,highschool_001.csv,0,34394,16,20,True,False,,-,,An ambitious high school student with diverse interests developing strong leadership skills by actively participating in different clubs and societies
+highschool,highschool_001.csv,1,29151,16,17,True,False,,-,,A high school student who is passionate about paleontology and looks up to scientists like Hou Xian-guang
+highschool,highschool_001.csv,2,29570,16,14,True,False,,-,,A high school student fascinated by how equations and theories apply to real-life constructions
+highschool,highschool_001.csv,3,30221,16,18,True,False,,-,,A high school student on the baseball team who is keen on learning the sport's history and tactics
+highschool,highschool_001.csv,4,30882,16,14,True,False,,-,,A curious high school student who assists in conducting and documenting their visual experiments
+highschool,highschool_001.csv,5,38849,16,13,True,False,,-,,A high school senior organizing a student-led political action group at their school
+highschool,highschool_001.csv,6,31270,16,15,True,False,,-,,A high schooler seeking guidance on how to improve their research skills for academic success
+highschool,highschool_001.csv,7,31407,16,18,True,False,,-,,A high school student with a keen interest in community service looking to learn from the teacher's experiences
+highschool,highschool_001.csv,8,31623,16,14,True,False,,-,,A high school student learning Python for their science fair project on artificial intelligence
+highschool,highschool_001.csv,9,32299,16,15,True,False,,-,,A high school student interested in computer science seeking advice on preparing for coding competitions
+highschool,highschool_001.csv,10,33060,16,10,False,False,,-,,an Austrian high school student who struggles with language courses
+highschool,highschool_001.csv,11,33324,16,11,False,False,,-,,A curious high school student researching names for a sociology project.
+highschool,highschool_001.csv,12,34296,16,15,False,False,,-,,A high school student who's just suffered a sports injury and is anxious about it
+highschool,highschool_001.csv,13,34666,16,12,False,False,,-,,A high school student struggling with the complexities of a long-distance relationship
+highschool,highschool_001.csv,14,36604,16,10,False,False,,-,,A British high school student studying for a history project.
+highschool,highschool_001.csv,15,37470,16,15,False,False,,-,,A high school student facing discrimination based on their religious beliefs in a religiously-affiliated school
+highschool,highschool_001.csv,16,38180,16,14,False,False,,-,,A high school student exploring potential career paths and values wisdom of older generations
+highschool,highschool_001.csv,17,39474,16,14,False,False,,-,,A high school student who volunteers at the bookstore and learns about marketing strategies
+highschool,highschool_001.csv,18,39625,16,14,False,False,,-,,An academically gifted high school student who values education and cherishes their close-knit family
+highschool,highschool_001.csv,19,39803,16,17,False,False,,-,,A busy high school student who has been thinking about joining a club for quite some time.
+highschool,highschool_001.csv,20,39911,16,18,False,False,,-,,"A high school student with passion for digital art, looking for channels to learn and improve their skills"
+highschool,highschool_001.csv,21,40356,16,18,False,True,fantasy,R,highschool_1,A high school student who is an avid fantasy book reader and loves hanging out in quiet spots
+highschool,highschool_001.csv,22,40594,16,20,False,False,,-,,A naturally gifted high school student famous for her school play performances and desiring a career on the big screen
+highschool,highschool_001.csv,23,41653,16,13,False,False,,-,,A high school student who is the president of the school's anti-drug coalition
+highschool,highschool_001.csv,24,41888,16,20,False,False,,-,,"A high school student interested in pursuing a career in software engineering, seeking guidance on getting started with .NET programming"
+highschool,highschool_001.csv,25,42138,16,16,False,False,,-,,A high school student who is new to reading and seeks guidance on where to start
+highschool,highschool_001.csv,26,43062,16,19,False,False,,-,,"A high school student working part-time jobs to support the family, motivated to study law to fight for justice"
+highschool,highschool_001.csv,27,43063,16,16,False,False,,-,,A high school student intrigued by consumer psychology and considering it as a future career path
+highschool,highschool_001.csv,28,44074,16,22,False,False,,-,,A fellow high school student who is a talented artist and often seeks the high schooler's input on color theory and composition
+highschool,highschool_001.csv,29,45052,16,19,False,False,,-,,I am a high school student in New Zealand who is very passionate about both mathematics and educational equity.
+highschool,highschool_001.csv,30,45458,16,23,False,False,,-,,"I am a Barbadian high school student deeply passionate about dance and choreography, and I am proud of my heritage and cultural icons."
+highschool,highschool_001.csv,31,46290,16,14,False,False,,-,,An engaged high school junior preparing for the national debate championship on civil liberties
+highschool,highschool_001.csv,32,46515,16,14,False,False,,-,,A high school student who is struggling to understand the metaphors in a poem
+highschool,highschool_001.csv,33,46576,16,12,False,False,,-,,A high school student struggling to understand the concept of inverse functions
+highschool,highschool_001.csv,34,46588,16,15,False,False,,-,,A high school student struggling to understand trigonometry and looking for extra help in math
+highschool,highschool_001.csv,35,46593,16,16,False,False,,-,,"A high school student passionate about social justice, looking to learn and engage with the exhibit"
+highschool,highschool_001.csv,36,46594,16,20,False,False,,-,,I am a curious high school student with a strong interest in biology and a penchant for watching medical dramas.
+highschool,highschool_001.csv,37,47067,16,19,False,False,,-,,a Cedar Brook high school student who is stressed out over grades and in desperate need of a tutor
+highschool,highschool_001.csv,38,47309,16,16,False,False,,-,,A high school student who is fulfilling their community service requirement by helping in the garden
+highschool,highschool_001.csv,39,47363,16,16,False,False,,-,,A high school student who is involved in multiple extracurricular activities and rarely sees their parent
+highschool,highschool_001.csv,40,47394,16,17,False,False,,-,,A senior high school student who excels in physics and dreams of designing the next record-breaking skyscraper
+highschool,highschool_001.csv,41,47704,16,17,False,False,,-,,A high school student who is fascinated by information management and dictatorship while working on school projects
+highschool,highschool_001.csv,42,48833,16,12,False,False,,-,,A high school student frustrated with changes to their favorite school programs
+highschool,highschool_001.csv,43,49184,16,13,False,False,,-,,A high school senior who loves history and plays in the school band
+highschool,highschool_001.csv,44,49293,16,20,False,False,,-,,An ambitious high school student who runs a small regional magazine and is always on the hunt for business tips
+highschool,highschool_001.csv,45,50009,16,13,False,False,,-,,A curious high school senior from Canada seriously considering universities overseas for study.
+highschool,highschool_001.csv,46,50866,16,16,False,False,,-,,A curious high school student interested in learning about the impact of economic policies on society
+highschool,highschool_001.csv,47,51156,16,11,False,False,,-,,A high school student concerned about their GPA and extracurricular activities
+highschool,highschool_001.csv,48,28966,16,8,False,False,,-,,a Kiwi high school student considering local universities
+highschool,highschool_001.csv,49,30893,16,20,False,False,,-,,A high school student who volunteers alongside their grandparent and learns about the importance of giving back to the community
+primary,primary_000.csv,0,7156,8.0,16,True,False,,-,,A curious elementary school student who eagerly awaits the next story on their daily bus ride
+primary,primary_000.csv,1,166888,8.0,15,True,False,,-,,An imaginative elementary school student with a pet iguana and a love for adventure stories
+primary,primary_000.csv,2,121646,8.0,22,True,False,,-,,A curious elementary school student who has just learned about millipedes in science class and is fascinated by all kinds of bugs.
+primary,primary_000.csv,3,193984,8.0,14,True,False,,-,,An elementary school student working on a community recycling project for a school fair
+primary,primary_000.csv,4,87051,7.0,13,True,False,,-,,An eager 7-year old boy who enjoys reading more than playing video games
+primary,primary_000.csv,5,6312,8.0,18,True,True,quest,-,,A curious elementary school student who looks forward to meeting the author and asking questions about their books
+primary,primary_000.csv,6,119552,8.0,14,True,False,,-,,A curious elementary school student in need of help with math and science homework
+primary,primary_000.csv,7,150806,8.0,5,True,False,,-,,A 3rd grade biology enthusiast
+primary,primary_000.csv,8,181586,8.0,13,True,False,,-,,A primary school student who eagerly provides input and suggestions for story development
+primary,primary_000.csv,9,79009,8.0,23,True,False,,-,,A local elementary school student who is part of a gardening club and looks up to the urban gardening enthusiast as a mentor
+primary,primary_000.csv,10,149509,8.0,18,False,False,,-,,An elementary school student who is motivated to read in order to earn rewards at the local business
+primary,primary_000.csv,11,94395,6.0,16,False,False,,-,,A 6-year-old child with a curious mind and a willingness to participate in cognitive development studies
+primary,primary_000.csv,12,99486,8.0,17,False,False,,-,,A group of elementary school students whose behaviors and academic performance are observed in different classroom setups
+primary,primary_000.csv,13,114126,7.0,8,False,False,,-,,A 7-year-old kid excited about meeting the Governor
+primary,primary_000.csv,14,150937,8.0,13,False,False,,-,,An 8-year-old child who is excited to learn skiing for the first time
+primary,primary_000.csv,15,153886,10.0,12,False,False,,-,,A 10-year-old book lover who inspired to write their own children's story
+primary,primary_000.csv,16,170391,5.0,15,False,False,,G,primary_1,a 5-year-old child who loves to watch cooking shows and pretend to be a chef.
+primary,primary_000.csv,17,175507,10.0,14,False,False,,-,,A 10-year-old child who struggles with reading and has a low interest in books
+primary,primary_000.csv,18,199408,3.0,18,False,False,,-,,A preschooler who shows a natural inclination towards music and has a strong interest in learning the violin
+primary,primary_000.csv,19,4283,8.0,15,False,False,,-,,A shy and anxious elementary school student who is afraid of needles and medical procedures
+primary,primary_000.csv,20,36345,8.0,16,False,False,,-,,"A nature-loving elementary school student who dreams of a city filled with grass, trees, and playgrounds"
+primary,primary_000.csv,21,116531,8.0,13,False,False,,-,,A elementary school student currently learning about how communication has evolved over time
+primary,primary_000.csv,22,188617,11.0,14,False,False,,R,primary_2,An 11-year-old kid who can't get enough of the 'Phoebe and Her Unicorn' series.
+primary,primary_000.csv,23,69618,5.0,16,False,False,,-,,A 5-year-old child who shares their enthusiasm for bugs and loves catching them in the garden
+primary,primary_000.csv,24,99544,8.0,16,False,False,,-,,A playful elementary school student who loves outdoor activities but often forgets to wash his hands
+primary,primary_000.csv,25,175514,8.0,17,False,False,,-,,a Taiwanese elementary school student who loves playing tennis and is a fan of the Chan sisters
+primary,primary_000.csv,26,31680,9.0,13,False,False,,-,,A 9-year-old child who requires multiple orthopedic surgeries due to a congenital condition
+primary,primary_000.csv,27,87721,6.0,9,False,False,,-,,A 6-year-old child with anxiety and social communication difficulties
+primary,primary_000.csv,28,113455,3.0,16,False,False,,-,,A cheerful and outgoing child who befriends the shy preschooler and helps them feel more comfortable
+primary,primary_000.csv,29,143476,3.0,14,False,False,,-,,A preschooler who loves being read to and discusses the pictures in the books
+primary,primary_000.csv,30,83839,3.0,11,False,False,,-,,A shy and anxious preschooler who is struggling with separation anxiety
+primary,primary_000.csv,31,135409,8.0,15,False,False,,-,,A timid 8-year-old child who is afraid of the water but eager to learn swimming
+primary,primary_000.csv,32,163845,8.0,16,False,False,,-,,A primary school student who serves as the first reader and critic of every new book
+primary,primary_000.csv,33,26671,8.0,19,False,True,quest,-,,A curious and enthusiastic elementary school student who loves asking questions about the human body and how it works
+primary,primary_000.csv,34,59699,8.0,15,False,False,,-,,An 8-year-old Sudanese child who received healthcare from the EMERGENCY Peadiatric Clinic in Port Sudan.
+primary,primary_000.csv,35,107870,8.0,15,False,False,,-,,An elementary school student who just started a project on plant life cycles and ecology
+primary,primary_000.csv,36,179253,10.0,18,False,False,,-,,A 10-year-old child who actively participates in school debates and is learning the importance of peaceful conflict resolution
+primary,primary_000.csv,37,94388,10.0,4,False,False,,-,,"A 10-year-old, dinosaur-obsessed kid"
+primary,primary_000.csv,38,175696,7.0,16,False,False,,-,,A curious 7-year-old who loves reading and immerses herself in the vibrant world of picture books
+primary,primary_000.csv,39,20940,3.0,11,False,False,,-,,A 3-year-old child who struggles with articulation and speech sound production
+primary,primary_000.csv,40,91607,10.0,8,False,False,,-,,a 10-year-old kid who has learned little programming
+primary,primary_000.csv,41,114691,5.0,9,False,True,castle knight,R,primary_1,A kindergartener who enjoys stories about knights and castles
+primary,primary_000.csv,42,188138,8.0,7,False,False,,-,,A curious primary school student from France.
+primary,primary_000.csv,43,56979,8.0,15,False,False,,-,,A elementary school student on the student council who voices peers' concerns about playground safety
+primary,primary_000.csv,44,103514,6.0,14,False,False,,-,,A 6-year-old child who experienced a traumatic event and is in need of therapy
+primary,primary_000.csv,45,111764,5.0,13,False,False,,-,,A quiet 5-year-old child who has just discovered the magic of picture books
+primary,primary_000.csv,46,11554,10.0,17,False,False,,-,,A 10-year-old child with autism spectrum disorder who benefits from occupational therapy to improve their motor skills
+primary,primary_000.csv,47,27701,8.0,16,False,False,,-,,A group of enthusiastic elementary school students who regularly visit the website for engaging educational content
+primary,primary_000.csv,48,144282,8.0,14,False,False,,-,,An elementary school student who looks forward to watching the weather report every day
+primary,primary_000.csv,49,147945,8.0,17,False,False,,-,,An elementary school student who shares their favorite pop songs with the principal and asks for recommendations
+primary,primary_001.csv,0,139249,10.0,14,True,True,sword,-,,A young child who develops their problem-solving abilities and vocabulary through solving crossword puzzles
+primary,primary_001.csv,1,52812,8.0,15,True,False,,-,,A shy and introverted third-grader who discovers the joy of reading through the librarian's recommendations
+primary,primary_001.csv,2,39019,8.0,12,True,False,,-,,An elementary school student who prefers reading traditional storybooks over digital ones
+primary,primary_001.csv,3,76805,8.0,14,True,False,,-,,A primary school student who loves learning new healthy recipes to cook at home
+primary,primary_001.csv,4,120494,9.0,15,True,False,,-,,A 9-year-old child who greatly enjoys the storytelling events and wants to become a writer
+primary,primary_001.csv,5,137880,11.0,6,True,False,,G,primary_2,An 11-year-old child obsessed with astronomy
+primary,primary_001.csv,6,144809,8.0,16,True,False,,-,,An elementary school student who helps in the garden and listens to stories of classic literature
+primary,primary_001.csv,7,100949,10.0,14,True,False,,-,,A lively ten-year-old who adores reading and regularly reviews books on her YouTube channel
+primary,primary_001.csv,8,48519,8.0,14,True,False,,-,,A fellow elementary school student who is fascinated by birds and enjoys drawing them
+primary,primary_001.csv,9,69941,8.0,18,True,False,,-,,A third-grade student who benefits from the integrated lesson plans and develops a love for reading and writing
+primary,primary_001.csv,10,107127,5.0,21,False,False,,-,,A 5-year-old child who was born with a cleft lip and palate and is undergoing speech therapy to improve his articulation
+primary,primary_001.csv,11,190020,5.0,5,False,False,,-,,Inquisitive 5 year old child
+primary,primary_001.csv,12,42259,10.0,18,False,False,,-,,A classmate of one of the children who looks forward to the bike rides as a fun outing
+primary,primary_001.csv,13,170972,9.0,16,False,True,firefight,-,,"A young child who, after experiencing a traumatic event, finds solace in the firefighters' comforting presence"
+primary,primary_001.csv,14,183033,11.0,13,False,False,,R,primary_3,A curious and engaged 5th grader who loves hearing stories about historical figures
+primary,primary_001.csv,15,178806,9.0,19,False,True,hero,-,,A child who looks up to the moderator as a superhero and diligently follows their recommendations for LEGO sets
+primary,primary_001.csv,16,25475,10.0,16,False,False,,-,,A ten years old kid from New York City who likes fun facts about different cultures
+primary,primary_001.csv,17,82925,10.0,17,False,False,,-,,A curious young child who spends weekends tinkering with toy cars and dreams of becoming a mechanic
+primary,primary_001.csv,18,133084,10.0,21,False,False,,-,,A young child who dreams of becoming an RC car racer and looks up to the shop owner as a mentor
+primary,primary_001.csv,19,193427,10.0,11,False,False,,-,,A fellow child who loves exploring and learning through interactive hardware
+primary,primary_001.csv,20,21270,10.0,13,False,False,,-,,A committed child actor who is always excited for the next school play
+primary,primary_001.csv,21,120892,9.0,18,False,False,,-,,A young child who eagerly looks forward to indulging in cotton candy and popcorn at the concession stand
+primary,primary_001.csv,22,67701,10.0,21,False,False,,-,,"A young child with a vivid imagination and a love for all things sweet, who eagerly awaits each birthday cake creation"
+primary,primary_001.csv,23,122941,10.0,14,False,False,,-,,A curious and adventurous child who looks forward to every outdoor lesson with excitement
+primary,primary_001.csv,24,154696,9.0,13,False,False,,-,,A nine-year-old girl struggling with reading comprehension but shows great enthusiasm for learning.
+primary,primary_001.csv,25,193704,10.0,15,False,False,,-,,A young child who dreams of becoming a zookeeper and loves learning about different animals
+primary,primary_001.csv,26,106533,11.0,16,False,False,,-,,A creative and imaginative fifth grader who loves to help design and decorate the reading spaces
+primary,primary_001.csv,27,120229,10.0,13,False,False,,-,,an aspiring child-chef who participated in the first season of MasterChef Junior (Brazil).
+primary,primary_001.csv,28,113654,8.0,15,False,False,,-,,A young child who enjoys playing simple and colorful board games with their older sibling
+primary,primary_001.csv,29,102799,10.0,19,False,False,,-,,A child with a sweet tooth who has dietary restrictions and relies on the dietitian for tasty dessert alternatives
+primary,primary_001.csv,30,178392,10.0,16,False,False,,-,,A young child who looks up to the basketball team captain and wants to learn math
+primary,primary_001.csv,31,121493,10.0,15,False,False,,-,,A curious and empathetic child who becomes the designated first aider in their friend group
+primary,primary_001.csv,32,35033,9.0,14,False,False,,-,,A young child with a thirst for knowledge and a love for bedtime stories
+primary,primary_001.csv,33,37956,11.0,14,False,False,,G,primary_3,A compassionate student who volunteers to disinfect the classroom to protect the child's health
+primary,primary_001.csv,34,373,10.0,7,False,False,,-,,A 10-year-old schoolboy who lives in Nigeria
+primary,primary_001.csv,35,21075,3.0,12,False,False,,-,,A curious and energetic preschooler who loves participating in gym class activities
+primary,primary_001.csv,36,195347,8.0,11,False,False,,-,,A shy elementary school student struggling to pronounce certain sounds correctly
+primary,primary_001.csv,37,103434,8.0,16,False,False,,-,,A struggling reader in elementary school who looks up to the reading specialist as a mentor
+secondary,secondary_000.csv,0,38352,12.0,13,True,False,,-,,An inquisitive middle school student joining the science club for the first time
+secondary,secondary_000.csv,1,164851,12.0,17,True,False,,-,,A bright middle schooler who voraciously reads science fiction and conducts small experiments in their spare time
+secondary,secondary_000.csv,2,124609,12.0,14,True,False,,-,,A creative middle schooler who has started a cooking vlog using the new kitchen
+secondary,secondary_000.csv,3,17374,12.0,12,True,False,,G,secondary_1,A curious middle school student who is fascinated by rocks and minerals
+secondary,secondary_000.csv,4,23313,12.0,16,True,False,,-,,A middle school student seeking guidance on how to improve their computer skills for school assignments
+secondary,secondary_000.csv,5,29945,12.0,13,True,False,,-,,A middle school band member interested in learning a variety of percussion instruments
+secondary,secondary_000.csv,6,148450,12.0,16,True,False,,-,,A shy but imaginative middle schooler who is looking for a captivating adventure novel to read
+secondary,secondary_000.csv,7,195641,12.0,19,True,False,,-,,A middle school student excited about earth sciences and participating in the school's science fair with a volcano project
+secondary,secondary_000.csv,8,26653,12.0,13,True,False,,G,secondary_3,An ambitious 7th grade student who loves to learn but struggles with dyscalculia
+secondary,secondary_000.csv,9,192817,12.0,17,True,False,,-,,A creative writing enthusiast in middle school who enjoys crafting stories and sometimes struggles with math homework
+secondary,secondary_000.csv,10,125281,12.0,7,False,False,,-,,A middle school student who dislikes mathematics.
+secondary,secondary_000.csv,11,191922,12.0,22,False,False,,-,,A fellow middle school dancer who also wears braces and shares tips and advice on how to maintain oral hygiene and confidence
+secondary,secondary_000.csv,12,8382,13.0,20,False,False,,-,,a 13-year-old middle school student who is neither particularly interested in poetry nor deeply versed on who Annelyse Gelman is.
+secondary,secondary_000.csv,13,37896,12.0,11,False,False,,-,,a South Korean middle school student who is a history nerd
+secondary,secondary_000.csv,14,104718,12.0,10,False,False,,-,,A bright and curious middle schooler struggling with reading comprehension
+secondary,secondary_000.csv,15,18769,12.0,14,False,False,,-,,A keen middle school student working on a project about famous architects in history
+secondary,secondary_000.csv,16,149329,12.0,19,False,False,,-,,A middle school student who attends the coding workshops and looks up to the advocate as a role model
+secondary,secondary_000.csv,17,192879,12.0,13,False,False,,-,,A curious middle school student who loves snakes and researching animals on Wikipedia.
+secondary,secondary_000.csv,18,74499,12.0,17,False,False,,-,,A shy and quiet middle school student who is always grateful for the bus driver's kind gestures
+secondary,secondary_000.csv,19,106024,12.0,19,False,False,,-,,A curious and science-minded middle school student who appreciates the nurse's informative and engaging presentations on health and wellness
+secondary,secondary_000.csv,20,87874,12.0,13,False,False,,-,,A Japanese middle school student who is a big fan of Super Sentai.
+secondary,secondary_000.csv,21,28109,12.0,12,False,False,,-,,A precocious middle school student benefiting from the sibling's guidance and support
+secondary,secondary_000.csv,22,97625,12.0,13,False,False,,-,,A middle school student interested in genetic genealogy and exploring their Irish heritage
+secondary,secondary_000.csv,23,47951,12.0,16,False,False,,-,,A middle school soccer player who is learning the importance of safety gear and fair play
+secondary,secondary_000.csv,24,166500,12.0,19,False,False,,-,,Another middle school student who is also struggling with coding assignments and seeks collaboration with the middle school student
+secondary,secondary_000.csv,25,66135,12.0,13,False,False,,-,,A shy middle schooler with a hidden knack for strategic thinking and chess
+secondary,secondary_000.csv,26,90612,12.0,19,False,False,,-,,A middle school student who aspires to be a nurse and seeks guidance on how to start their journey
+secondary,secondary_000.csv,27,112135,12.0,17,False,False,,-,,A middle school student who is obsessed with freshwater aquariums and often daydreams about discovering new species.
+secondary,secondary_000.csv,28,122372,12.0,14,False,False,,-,,A curious middle school student who loves playing strategy games based on ancient civilizations
+secondary,secondary_000.csv,29,20456,12.0,13,False,False,,-,,"A middle schooler struggling with attention and behavior issues, benefiting from personalized interventions"
+secondary,secondary_000.csv,30,53014,12.0,15,False,False,,-,,A middle school student who aspires to beat their grandparent in a game of chess
+secondary,secondary_000.csv,31,90719,12.0,18,False,False,,G,secondary_2,A curious middle school student who loves learning about aerodynamics and helps their grandparent with building model airplanes
+secondary,secondary_000.csv,32,122827,12.0,12,False,False,,-,,a middle school student who loves reading books about animals and history
+secondary,secondary_000.csv,33,144183,12.0,8,False,False,,-,,"a secondary school student in Delta State, Nigeria"
+secondary,secondary_000.csv,34,197487,12.0,11,False,False,,-,,A middle school student who participated in building the arcade machine
+secondary,secondary_000.csv,35,53203,12.0,8,False,False,,-,,7th grade student in a computer science class
+secondary,secondary_000.csv,36,90818,12.0,15,False,False,,-,,A middle school student currently working on a science fair project about the water cycle
+secondary,secondary_000.csv,37,114465,12.0,17,False,False,,-,,A fellow middle school student from another country who shares their experiences and challenges in expressing empathy
+secondary,secondary_000.csv,38,155660,12.0,9,False,False,,-,,Non-English speaking middle school student struggling to learn English
+secondary,secondary_000.csv,39,41399,12.0,11,False,False,,-,,"a middle school student who loves music, movies, and television shows."
+secondary,secondary_000.csv,40,53699,12.0,13,False,False,,-,,A group of enthusiastic middle school students eager to learn about human evolution
+secondary,secondary_000.csv,41,131821,12.0,12,False,False,,-,,A curious middle school student from India studying for a history test
+secondary,secondary_000.csv,42,184367,12.0,8,False,False,,-,,a fourth-grade student at the Northeast Middle School
+secondary,secondary_000.csv,43,5301,12.0,12,False,False,,-,,a middle school student who has just started learning history in school.
+secondary,secondary_000.csv,44,20845,12.0,15,False,False,,-,,A middle schooler with severe allergies who relies on the school nurse for emergency care
+secondary,secondary_000.csv,45,21697,12.0,6,False,False,,-,,a middle school student from Uganda
+secondary,secondary_000.csv,46,173385,12.0,8,False,False,,-,,A student at Mountain Logan Middle School (MLMS)
+secondary,secondary_000.csv,47,36766,12.0,8,False,False,,-,,an Israeli student attending Stephen Lewis Secondary School
+secondary,secondary_000.csv,48,43752,12.0,13,False,False,,-,,A rebellious middle school student who is uninterested in learning about extinct creatures
+secondary,secondary_000.csv,49,134631,12.0,12,False,False,,R,secondary_1,A curious middle school student fascinated by the tales of King Arthur
+secondary,secondary_001.csv,2,69806,12.0,14,True,True,legend,R,secondary_2,A middle schooler who loves exploring their town's history through geocaching and local legends
+secondary,secondary_001.csv,3,85360,12.0,12,True,False,,-,,A middle school student working on a school project about mystery novels
+secondary,secondary_001.csv,4,92105,12.0,15,True,False,,-,,A secondary school student who is just starting to learn about programming and open-source projects
+secondary,secondary_001.csv,5,173036,12.0,14,True,False,,-,,A curious and inquisitive middle school student eager to learn about the town's past
+secondary,secondary_001.csv,6,111683,13.0,17,True,True,legend,R,secondary_3,An ambitious 8th grader with a penchant for documentary filmmaking and a keen interest in local legends
+secondary,secondary_001.csv,39,198636,12.0,14,False,False,,-,,A curious and enthusiastic group of middle school students eager to learn through gaming
+secondary,secondary_001.csv,40,21530,12.0,16,False,False,,-,,A middle school student who turns to the stream for encouragement while dealing with school stress
+secondary,secondary_001.csv,42,192879,12.0,13,False,False,,-,,A curious middle school student who loves snakes and researching animals on Wikipedia
+university,university_000.csv,0,29158,18.0,8,True,False,,G,university_2,A college freshman interested in studying automobile engineering
+university,university_000.csv,1,42729,18.0,7,True,False,,-,,A freshman in mathematics at an university
+university,university_000.csv,2,94796,18.0,12,True,False,,-,,A first-year female undergraduate who is majoring in electronics at a university
+university,university_000.csv,3,131810,18.0,14,True,False,,-,,A first-year history student at Oregon State University with some interest in environmental topics
+university,university_000.csv,4,136245,18.0,22,True,False,,-,,A budding film music composer currently studying at Berklee College of Music who idolizes established composers and seeks inspiration from their careers
+university,university_000.csv,5,5343,18.0,19,True,False,,-,,A first-year university student who dreams of studying in a foreign country to immerse themselves in a different culture
+university,university_000.csv,6,30625,18.0,13,True,False,,-,,An incoming freshman at Barton College who's interested in studying audio recording technologies
+university,university_000.csv,7,24123,18.0,14,True,False,,-,,A college freshman discovering the world of literature and finding their passion for writing
+university,university_000.csv,8,195956,18.0,14,True,False,,-,,A first-year university student majoring in English with little background in chemistry or biology
+university,university_000.csv,9,49350,18.0,10,True,False,,-,,A freshman at the University of Vermont studying Business Administration
+university,university_000.csv,10,95088,18.0,14,False,False,,-,,a freshman college student who is the first in his family to attend college
+university,university_000.csv,11,132723,18.0,8,False,False,,-,,a freshman psychology student at Palo Alto University
+university,university_000.csv,12,113530,18.0,5,False,False,,-,,a freshman at Columbia College
+university,university_000.csv,13,128278,18.0,11,False,False,,-,,"a freshman biomedical engineering student at the University of Massachusetts, Lowell"
+university,university_000.csv,14,153707,18.0,14,False,False,,-,,"A freshman chemistry student pursuing a Bachelor's degree at the University of California, Irvine."
+university,university_000.csv,15,194503,18.0,8,False,False,,-,,an ambitious freshman now studying at Baker University
+university,university_000.csv,16,42594,18.0,11,False,False,,-,,a freshman student considering joining a fraternity at Illinois Wesleyan University.
+university,university_000.csv,17,78061,18.0,12,False,False,,-,,A freshman student at Wayne State College who's never experienced a tornado
+university,university_000.csv,18,194725,18.0,19,False,False,,-,,A freshman in college who is interested in studying abroad but is unsure about the application requirements and process
+university,university_000.csv,19,45780,18.0,8,False,False,,-,,A freshman student at Artsakh State University (ArSU)
+university,university_000.csv,20,67904,18.0,10,False,False,,-,,a freshman history student at the National University of Singapore
+university,university_000.csv,21,71887,18.0,16,False,False,,-,,An international student from a non-Christian country who has recently started studying at a Western university.
+university,university_000.csv,22,6306,18.0,8,False,False,,-,,a freshman art student at Carnegie Mellon University
+university,university_000.csv,23,97220,18.0,11,False,False,,-,,A freshman who just joined the Temple University Diamond Marching Band.
+university,university_000.csv,24,154620,18.0,8,False,False,,-,,a first-year architecture student at Japan Women's University
+university,university_000.csv,25,2460,18.0,15,False,False,,-,,A college freshman experiencing the challenges of living away from home for the first time
+university,university_000.csv,26,19507,18.0,9,False,False,,-,,"A first-year university student from Lima, Peru studying history."
+university,university_000.csv,27,36793,18.0,9,False,False,,-,,a freshman student preparing to enroll in Elon University
+university,university_000.csv,28,46202,18.0,10,False,False,,-,,a freshman at a UK university who follows fashion trends
+university,university_000.csv,29,68568,18.0,8,False,False,,-,,a freshman college student majoring in Social Genetics
+university,university_000.csv,30,72382,18.0,19,False,True,fenc,R,university_1,a freshman in university who is passionate about fencing and is planning to participate in future World Fencing Championship
+university,university_000.csv,31,82428,16.0,11,False,False,,-,,"a recent graduate of Woodbridge High School, now studying at university"
+university,university_000.csv,32,145283,18.0,24,False,False,,-,,An average college freshman who is more interested in subjects related to his chosen major and is not particularly enthusiastic about general education requirements
+university,university_000.csv,33,149464,18.0,11,False,False,,-,,A first-year law student studying at the University of São Paulo
+university,university_000.csv,34,13059,18.0,11,False,False,,-,,A first-year university student who struggles with parking availability on campus
+university,university_000.csv,35,115931,18.0,20,False,False,,-,,"a film student in their first year of university, learning about different roles on film sets for the first time."
+university,university_000.csv,36,182143,18.0,20,False,False,,-,,a freshman student at the University of Alabama who participates in the school band and cheers for every home game.
+university,university_000.csv,37,13698,18.0,16,False,False,,-,,a freshman at the American University in Dubai who is majoring in Digital Production and Storytelling
+university,university_000.csv,38,86035,18.0,9,False,False,,-,,a first-year biology student at the University of Sheffield
+university,university_000.csv,39,150215,18.0,18,False,False,,-,,a freshman student at the College of Charleston who relies heavily on Information Technology services in his learning.
+university,university_000.csv,40,197242,16.0,16,False,False,,-,,"A current college football player who graduated from Wells High School, where Timothy Roche coached me"
+university,university_000.csv,41,8181,18.0,12,False,False,,-,,a freshman college student who is searching for the perfect college accommodation.
+university,university_000.csv,42,57362,18.0,13,False,False,,-,,A sports broadcasting intern who is a freshman at the University of Arizona
+university,university_000.csv,43,64610,18.0,14,False,False,,G,university_3,A freshman at Oklahoma State University who is eagerly anticipating participating in student government.
+university,university_000.csv,44,73411,18.0,15,False,False,,-,,"An eager university student aiming to complete their first Ironman, studying sports science and nutrition"
+university,university_000.csv,45,93013,18.0,15,False,False,,-,,A first-year college student majoring in business and has no particular interest in extinct species
+university,university_000.csv,46,41919,18.0,15,False,False,,G,university_1,"A freshman student who is excited about joining an ""Ultimate Frisbee"" club at the University."
+university,university_000.csv,47,10520,18.0,6,False,False,,-,,Introductory level computer engineering university student
+university,university_000.csv,48,29585,18.0,9,False,False,,-,,a freshman college football player for Alabama State University
+university,university_000.csv,49,161077,18.0,14,False,False,,R,university_3,A freshman student at Southern Illinois University Carbondale who is passionate about heritage conservation
+university,university_001.csv,0,65578,18.0,12,True,False,,-,,A first-year university student who just completed a course in number theory
+university,university_001.csv,1,65782,18.0,17,True,False,,-,,A first-year college student who is timid and anxious about situations that involve big crowds and strangers
+university,university_001.csv,2,174315,18.0,11,True,False,,-,,A first-year university student who values honesty and integrity in academics
+university,university_001.csv,3,44203,18.0,12,True,False,,-,,A college freshman who struggles with distinguishing reliable information from misinformation online
+university,university_001.csv,4,58530,18.0,10,True,False,,-,,A first-year college student majoring in engineering struggling with calculus
+university,university_001.csv,5,29065,18.0,16,True,False,,R,university_2,A college freshman enrolled in an archaeology course and inspired by the stories of past civilizations
+university,university_001.csv,6,33565,18.0,12,True,False,,-,,A college freshman volunteering in social work inspired by early education experiences
+university,university_001.csv,7,184394,18.0,28,True,False,,-,,A freshman student at Cleveland State University who is eager to deepen his understanding of Middle Eastern Studies and needs to collect various academic resources for his study.
+university,university_001.csv,8,143216,18.0,15,True,False,,-,,A freshman at Utah Tech University enthusiastic about football and deeply involved in school spirit
+university,university_001.csv,9,100034,18.0,7,True,False,,-,,An university freshman interested in cross-disciplinary studies
+university,university_001.csv,10,141773,18.0,11,False,False,,-,,A freshman college student who just started following college baseball closely
+university,university_001.csv,11,178319,18.0,15,False,False,,-,,A freshman music student who just got accepted into St. Mary’s University in San Antonio.
+university,university_001.csv,12,183170,18.0,12,False,False,,-,,a freshman majoring in linguistics at Ternopil Volodymyr Hnatiuk National Pedagogical University
+university,university_001.csv,13,199048,18.0,12,False,False,,-,,A freshman student who just joined Troy University and doesn't understand basketball
+university,university_001.csv,14,69617,18.0,9,False,False,,-,,A freshman studying sociology at Estrella Mountain Community College
+university,university_001.csv,15,106490,18.0,15,False,False,,-,,"an overly anxious, cautious, and health-conscious student studying at Bluegrass Community and Technical College (BCTC)."
+university,university_001.csv,16,186472,18.0,9,False,False,,-,,an enthused freshman student at the University of Worcester
+university,university_001.csv,17,23314,18.0,21,False,False,,-,,"a young, aspiring Korean actor currently studying at the same Chung-Ang University, Department of Theater and Film, that Nam Gi-ae attended."
+university,university_001.csv,18,107068,18.0,16,False,False,,-,,a university student who's just turned 18 and is going to vote for the first time
+university,university_001.csv,19,111787,18.0,8,False,False,,-,,an undecided freshman at the University of Georgia
+university,university_001.csv,20,147600,18.0,11,False,False,,-,,a university freshman who is planning to apply for student loans
+university,university_001.csv,21,152528,18.0,11,False,False,,-,,A freshman track athlete at Amherst College who gets intimidated easily
+university,university_001.csv,22,40183,18.0,12,False,False,,-,,An international student from India enrolled at the University of King's College
+university,university_001.csv,23,77670,18.0,9,False,False,,-,,A first-year student in Bioengineering at Imperial College London
+university,university_001.csv,24,183507,18.0,9,False,False,,-,,"a freshman studying at the American University Washington, DC"
+university,university_001.csv,25,107780,18.0,13,False,False,,-,,"A freshman student of Brock University studying online from her home country, India."
+university,university_001.csv,26,169149,18.0,11,False,False,,-,,a freshman student recently accepted to the South Carolina Honors College
+university,university_001.csv,27,65428,18.0,7,False,False,,-,,a freshman business student at Oakland University.
+university,university_001.csv,28,135243,18.0,19,False,False,,-,,A university freshman who navigated through high school with help from the counselor and is now studying social work
+university,university_001.csv,29,28250,18.0,20,False,False,,-,,a freshman student enrolled at Canisius College who is a dedicated fan of the Golden Griffins men's ice hockey team.
+university,university_001.csv,30,52805,18.0,8,False,False,,-,,a freshman studying at Penn State Behrend university
+university,university_001.csv,31,106473,18.0,12,False,False,,-,,A university student benefiting from the Fees Free policy in New Zealand
+university,university_001.csv,32,183075,18.0,17,False,False,,-,,A first-year economy student at a less competitive college who initially chose the program out of impulsion.
+university,university_001.csv,33,186034,18.0,13,False,False,,-,,A college freshman who loved photography and was close friends with Dylan Pietrs
+university,university_001.csv,34,21547,18.0,17,False,False,,-,,A young Japanese university student studying abroad who is a fan of Haruka Ito and her dog
