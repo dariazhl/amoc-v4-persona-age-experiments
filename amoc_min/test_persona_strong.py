@@ -1,10 +1,3 @@
-"""The stronger-persona switches (branch feature/persona-effect-stronger).
-
-Offline: a fake model answers each prompt by its wording, so every step of
-the new reader path can be checked without a server.
-
-    python -m pytest amoc_min/test_persona_strong.py
-"""
 import json
 
 import pytest
@@ -18,8 +11,6 @@ PERSONA = "A lively ten-year-old who reviews books on her YouTube channel"
 
 
 def passes():
-    """Two sentences, analysed the way analyze_story stores them. The shared
-    (persona-free) list offers one inference: knight -- carries -- sword."""
     out = []
     for i, (sent, trips, inferred) in enumerate([
             ("A young knight rode through the forest.",
@@ -35,26 +26,25 @@ def passes():
 
 
 class Fake:
-    """Answers by prompt wording and records every prompt it was sent."""
     def __init__(self, license_ok=True):
         self.prompts, self.license_ok = [], license_ok
 
     def ask(self, p):
         self.prompts.append(p)
-        if "checking whether candidate inferences" in p:        # NEUTRAL_LICENSE
+        if "checking whether candidate inferences" in p:
             n = p.count(" -- ")
             return json.dumps({"judgements": [{"n": i, "inferable": self.license_ok}
                                               for i in range(n)]})
-        if "additional concepts and properties" in p:                  # INFER_RELATIONSHIPS
+        if "additional concepts and properties" in p:
             return json.dumps({"inferences": [
                 {"triplet": ["knight", "rides", "horse"], "from": []},
                 {"triplet": ["knight", "watches", "youtube"], "from": []}]})
-        if "Name concepts and properties" in p:                        # INFER_OBJECTS
+        if "Name concepts and properties" in p:
             return json.dumps({"concepts": ["horse", "youtube"], "properties": []})
-        if '"makes"' in p:                                             # selection prompts
+        if '"makes"' in p:
             n = p.count(" -- ")
             return json.dumps({"judgements": [{"n": i, "makes": True} for i in range(n)]})
-        if "scores" in p or "SCORE" in p:                              # NARRATIVE_RELEVANCE
+        if "scores" in p or "SCORE" in p:
             return json.dumps({"scores": [], "context_shift": False})
         return "{}"
 
@@ -62,7 +52,7 @@ class Fake:
 @pytest.fixture
 def switches(monkeypatch):
     for k in ("PERSONA_GENERATES", "STRICT_SELECTION", "READER_CAPACITY", "PERSONA_IN_DECAY",
-              "LOOSE_LICENSE"):
+              "LOOSE_LICENSE", "NO_JUDGE"):
         monkeypatch.setattr(C, k, False)
     return lambda **kw: [monkeypatch.setattr(C, k, v) for k, v in kw.items()]
 
@@ -84,17 +74,17 @@ def test_generating_reader_proposes_its_own_inferences(switches):
     llm = Fake()
     _, counts, _, g = read(passes(), llm=llm, persona=PERSONA)
     gen = [p for p in llm.prompts if "Name concepts and properties" in p]
-    assert gen and all(PERSONA in p for p in gen)                    # step 2: persona-conditioned
+    assert gen and all(PERSONA in p for p in gen)
     objs = {t[2] for t in inferred_edges(g)}
-    assert "horse" in objs                                            # the reader's own inference
-    assert "sword" not in objs                                        # not the shared list
+    assert "horse" in objs
+    assert "sword" not in objs
     assert counts[0]["proposed"] == 2
 
 
 def test_persona_words_are_not_banned_the_judge_decides(switches):
     switches(PERSONA_GENERATES=True)
     _, counts, _, g = read(passes(), llm=Fake(), persona=PERSONA)
-    assert "youtube" in {t[2] for t in inferred_edges(g)}             # 'youtube' is only in the persona
+    assert "youtube" in {t[2] for t in inferred_edges(g)}
     assert "banned" not in counts[0]
     _, _, _, g = read(passes(), llm=Fake(license_ok=False), persona=PERSONA)
     assert "youtube" not in {t[2] for t in inferred_edges(g)}
@@ -145,14 +135,14 @@ def test_capacity_defaults_reproduce_the_model(switches):
     assert g.max_carryover == C.MAX_CARRYOVER_NODES
     assert g.carryover_decay == C.CARRYOVER_DECAY
     assert g.llm_carryover_cap == C.LLM_CARRYOVER_CAP
-    assert C.capacity_for("primary") == 1.0                           # switch off -> no effect
+    assert C.capacity_for("primary") == 1.0
 
 
 def test_capacity_shrinks_with_regime_when_on(switches):
     switches(READER_CAPACITY=True)
     caps = [C.capacity_for(r) for r in ("primary", "secondary", "highschool", "university")]
     assert caps == sorted(caps) and caps[-1] == 1.0
-    assert C.capacity_for(None) == 1.0                                # baseline reader
+    assert C.capacity_for(None) == 1.0
     small = Graph(capacity=C.capacity_for("primary"))
     assert small.max_carryover < C.MAX_CARRYOVER_NODES
     assert small.carryover_decay < C.CARRYOVER_DECAY
@@ -188,3 +178,17 @@ def test_every_proposal_is_logged_with_its_outcome(switches, ok, status):
 def test_reader_without_generation_logs_no_proposals(switches):
     _, counts, _, _ = read(passes(), llm=Fake(), persona=PERSONA)
     assert all("proposals" not in c for c in counts)
+
+
+@pytest.mark.parametrize("ok", [True, False])
+def test_no_judge_skips_the_judge_and_rejects_nothing(switches, ok):
+    """Judge-off ablation: no judge prompt is sent, and every valid proposal is drawn, whatever
+    the judge would have said (license_ok=False would reject everything with the judge on)."""
+    switches(PERSONA_GENERATES=True, NO_JUDGE=True)
+    llm = Fake(license_ok=ok)
+    _, counts, _, _ = read(passes(), llm=llm, persona=PERSONA)
+    assert not [p for p in llm.prompts if "checking whether candidate inferences" in p]
+    log = {p["triplet"][2]: p["status"] for p in counts[0]["proposals"]}
+    assert log == {"horse": "drawn", "youtube": "drawn"}
+    C.apply_persona_cfg({"no_judge": False})
+    assert not C.NO_JUDGE

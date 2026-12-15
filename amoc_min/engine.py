@@ -1,23 +1,3 @@
-"""The whole model: story analysis, reader pass, activation, matrix.
-
-Follows v4's analyze() per sentence:
-
-    extract content words (spaCy)  ->  text nodes
-    RELATIONSHIPS                  ->  text edges
-    INFER_OBJECTS                  ->  inferred concepts / properties
-    INFER_RELATIONSHIPS            ->  candidate inferred relationship triplets
-    READER_INFERENCES (persona)    ->  which of them this reader makes
-    SELECT_RELEVANT_EDGES          ->  revive those, fade the rest
-    activation                     ->  one matrix column
-
-Decay is NOT a timer. As in v4's reactivate_relevant_edges, every sentence the
-model is asked which edges still relate to the text; those are revived, and
-only the unselected ones (bar any added this sentence) fade.
-
-The first five steps are persona-free, so they run once for the story and are
-cached: the persona only chooses reader inferences, which keeps faithfulness structural
-(it may select, never invent) and keeps concept labels canonical.
-"""
 import json
 import logging
 import os
@@ -40,11 +20,6 @@ from .prompts import (INFERENCE_NUDGE, INFER_OBJECTS,
 
 
 def _parse(text, default):
-    """First JSON value in a reply. When the caller's default is a dict (every
-    caller here does .get on the result), only ever return a dict: some models
-    (Qwen3.8) answer a bare list, or prefix the object with a bracketed
-    aside, and the old 'earliest { or [' rule handed that list straight to
-    .get(). For a reply that opens with '{' the result is unchanged."""
     text = text or ""
     if not isinstance(default, dict):
         m = re.search(r"\{.*\}|\[.*\]", text, re.S)
@@ -59,10 +34,10 @@ def _parse(text, default):
         if isinstance(v, dict):
             return v
         if isinstance(v, list) and len(v) == 1 and isinstance(v[0], dict):
-            return v[0]                     # [{...}] -> {...}
+            return v[0]
         return None
 
-    m = re.search(r"\{.*\}", text, re.S)    # widest {...}: the old behaviour
+    m = re.search(r"\{.*\}", text, re.S)
     if m:
         try:
             v = as_dict(json.loads(m.group(0)))
@@ -78,7 +53,7 @@ def _parse(text, default):
                 return v
         except json.JSONDecodeError:
             pass
-    dec = json.JSONDecoder()                # first well-formed {...} anywhere
+    dec = json.JSONDecoder()
     for s in re.finditer(r"\{", text):
         try:
             v, _ = dec.raw_decode(text, s.start())
@@ -110,19 +85,6 @@ def _strs(raw):
 
 
 def _attaching(items, present):
-    """Order `items` so each attaches to the graph, and drop the rest.
-
-    An item attaches when one endpoint is already present. Iterated to a
-    fixpoint, so a chain admitted earlier in the same sentence can extend:
-    `knight -> pursuit` anchors `pursuit`, which then lets `pursuit -> chase`
-    in. Anything still unattached when nothing more can be added is a
-    satellite, and is returned to no one.
-
-    `present` is mutated, so the caller chooses the graph this is judged
-    against: a hypothetical one (every item admitted) for the persona-free
-    candidate set, or the real one, re-read each round, for what a given
-    reader actually draws.
-    """
     pool, out = list(items), []
     while True:
         moved = False
@@ -147,16 +109,13 @@ class LLM:
     def ask(self, prompt):
         body = json.dumps({
             "model": self.model, "temperature": self.temperature,
-            "max_tokens": 2048,             # never clip a long inferred list
+            "max_tokens": 2048,
             "messages": [{"role": "user", "content": prompt}],
         }).encode()
         req = urllib.request.Request(self.url, body,
                                      {"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=C.TIMEOUT) as r:
             raw = r.read().decode("utf-8", "replace")
-        # Fail with the server's actual reply, not a bare NoneType: a new model
-        # can answer 200 with no choices, or put everything in its reasoning
-        # channel and leave content null (a hybrid left in thinking mode).
         try:
             data = json.loads(raw)
         except ValueError:
@@ -178,20 +137,14 @@ class LLM:
 
 
 def _validate(sentence, triplets, log=None, existing=()):
-    """Deterministic admission, ported from amoc/admission/. No LLM call:
-    these are structural rules, identical for every reader, so they belong in
-    the story analysis and cost nothing."""
     return admit_all(triplets, log, sentence=sentence, existing=existing)
 
 
 def _nodes_from_text(words):
-    """v4 renders these as ' - (surface, node_type)' lines."""
     return "".join(f" - ({w}, {k})\n" for w, _, k in words) or " (none)\n"
 
 
 def _as_reader(prompt, persona):
-    """--persona-decay: ask the what-stays-in-mind question on behalf of one
-    reader. Unchanged for the baseline reader and whenever the flag is off."""
     if C.PERSONA_IN_DECAY and persona:
         return READER_FRAME.format(persona=persona) + prompt
     return prompt
@@ -199,14 +152,6 @@ def _as_reader(prompt, persona):
 
 def _reactivate(llm, g, nodes, context_text, just_added, sentence_text="",
                 persona=None):
-    """v5's NARRATIVE_RELEVANCE: the model scores every edge 0/1/2 for whether
-    the story's current context still applies to it.
-
-    The score becomes the edge's traversal cost, so activation decays through
-    distance rather than snapping to zero: CONTINUOUS edges cost one hop,
-    FADING two, DISCONTINUOUS are untraversable. Returns (explanations,
-    context_shift) for the triplet log.
-    """
     listing, order = g.edges_str(nodes, only_active=False)
     if not order:
         return {}, False
@@ -227,13 +172,8 @@ def _reactivate(llm, g, nodes, context_text, just_added, sentence_text="",
     for i, e in enumerate(order):
         sc = scored.get(i)
         if sc is None:
-            continue                         # unscored -> leave as is
+            continue
         e.relevance = max(0, min(2, sc))
-        # v5 pipeline/decay.py removes on score 1 as well as 0: its rubric
-        # makes 1 mean "only the subject is still present", which it treats
-        # as superseded. amoc_min left 1 untouched, so a FADING edge could
-        # sit active indefinitely. Under the LLM ageing rule that is one of
-        # the three things keeping the live set from ever shrinking.
         drop = sc <= 0 or (sc == 1 and C.LLM_DROP_FADING
                            and C.RELATION_AGEING == C.AGEING_LLM)
         if sc >= 2:
@@ -245,15 +185,6 @@ def _reactivate(llm, g, nodes, context_text, just_added, sentence_text="",
 
 
 def _rate(llm, g, context_text, just_added, sentence_text="", persona=None):
-    """--llm-score: the model rates every relationship 0-5 and the rating IS
-    its activation. Returns (explanations, context_shift) for the triplet log.
-
-    What the current sentence states is 5 without asking. Everything else is
-    listed, inactive relationships included, so one can come back. A
-    relationship the reply does not rate -- a clipped or unparseable answer,
-    a failed call, no LLM at all -- loses one point rather than keeping its
-    old rating, so nothing can stay alive by going unrated.
-    """
     stated = [e for e in just_added if e.source == "text"]
     for e in stated:
         e.rate(5, g.edge_forget, asserted=True)
@@ -271,7 +202,7 @@ def _rate(llm, g, context_text, just_added, sentence_text="", persona=None):
             logging.exception("activation rating failed; every relationship "
                               "loses a point this sentence")
     raw = out.get("scores") or {}
-    if isinstance(raw, list):               # tolerate [{"n":1,"score":3}, ...]
+    if isinstance(raw, list):
         raw = {str(x.get("n")): x.get("score") for x in raw
                if isinstance(x, dict)}
     reasoning, explanations = out.get("reasoning") or "", {}
@@ -287,11 +218,6 @@ def _rate(llm, g, context_text, just_added, sentence_text="", persona=None):
 
 
 def analyze_story(llm, cache=None, sentences=None):
-    """Persona-free, so it runs once for the story and is shared by every
-    reader: what each sentence states, and what it a reader could infer.
-
-    `sentences` defaults to the knight story; run_texts.py passes the Keefe
-    and O'Brien texts through the same analysis."""
     if cache and os.path.exists(cache):
         return json.load(open(cache))
 
@@ -324,8 +250,6 @@ def analyze_story(llm, cache=None, sentences=None):
         just_added = [e for e in (g.add(s, r, o, "text", i)
                                   for s, r, o in triplets) if e]
 
-        # v4 shows the inference stage only the TEXT-based subgraph, which is
-        # what keeps this whole pass persona-free and therefore cacheable.
         text_active = g.active_nodes(only_text=True)
         tmpl = INFER_OBJECTS_FIRST if first else INFER_OBJECTS
         infer_prompt = tmpl.format(
@@ -335,7 +259,6 @@ def analyze_story(llm, cache=None, sentences=None):
             edges_from_graph=g.edges_str(text_active, only_text=True)[0])
         obj = _parse(llm.ask(infer_prompt), {})
         if not (_strs(obj.get("concepts")) or _strs(obj.get("properties"))):
-            # v5's INFERENCE_NUDGE: one retry when the stage adds nothing
             obj = _parse(llm.ask(infer_prompt + INFERENCE_NUDGE.format(
                 previous=json.dumps(obj)[:200])), {})
 
@@ -388,7 +311,7 @@ def analyze_story(llm, cache=None, sentences=None):
 
     if cache:
         os.makedirs(os.path.dirname(cache) or ".", exist_ok=True)
-        tmp = f"{cache}.{os.getpid()}.tmp"      # atomic: tasks may race
+        tmp = f"{cache}.{os.getpid()}.tmp"
         with open(tmp, "w") as f:
             json.dump(passes, f, indent=1)
         os.replace(tmp, cache)
@@ -396,12 +319,6 @@ def analyze_story(llm, cache=None, sentences=None):
 
 
 def _select_reader_inferences(llm, persona, sentence, candidates):
-    """The only place the persona enters the model.
-
-    Candidates are candidates as a numbered list and chosen by number, so a
-    reader cannot reword a concept even in principle. No cap is applied: the
-    count is recorded as a diagnostic, never used to truncate.
-    """
     if not candidates:
         return [], None
     lines = [f"{i}. {s} -- {r} -> {o}" for i, (s, r, o) in
@@ -424,14 +341,9 @@ def _select_reader_inferences(llm, persona, sentence, candidates):
 
 
 def _reader_generates(llm, g, persona, step, first, seen):
-    """Step 2: THIS reader proposes its own inferences, through the same two
-    prompts the shared analysis uses, with the reader put in front. Then the
-    persona-free check of step 3 that does not need a model: the structural
-    validation. The neutral judge is _neutral_license. Returns (candidates,
-    log): the log has one entry per proposal, with status invalid / valid."""
     words, sent = step["words"], step["sentence"]
     nft = _nodes_from_text(words)
-    active = g.active_nodes()               # the reader's OWN graph, inferences included
+    active = g.active_nodes()
     frame = READER_GENERATE_FRAME.format(persona=persona)
     tmpl = INFER_OBJECTS_FIRST if first else INFER_OBJECTS
     prompt = frame + tmpl.format(
@@ -469,11 +381,6 @@ def _reader_generates(llm, g, persona, step, first, seen):
 
 
 def _neutral_license(llm, context, sentence, candidates):
-    """Step 3, the neutral judge: keeps only candidates that follow from the
-    text. Persona-free, so it is the same test for every reader. If the reply
-    cannot be read, every candidate is kept (they already passed the
-    structural checks) and the failure is reported, rather than leaving this
-    reader with no inferences for the sentence. Returns (kept, failed)."""
     if not candidates:
         return [], False
     lines = [f"{i}. {s} -- {r} -> {o}" for i, (s, r, o) in
@@ -498,12 +405,6 @@ def _neutral_license(llm, context, sentence, candidates):
 
 def read(passes, llm=None, persona=None,
          snapshots=None, on_sentence=None, meta=None, capacity=1.0):
-    """One reader's pass. Returns (columns, reader inferences, triplet records, graph).
-
-    persona=None draws the full candidate inferred relationships: the ideal reader the Landscape
-    reference represents. A chained inference is candidates only once its parent
-    was drawn by THIS reader, so inference depth is persona-dependent.
-    """
     snapshots = [] if snapshots is None else snapshots
     g = Graph(capacity=capacity)
     columns, counts, records, history = [], [], [], {}
@@ -518,36 +419,17 @@ def read(passes, llm=None, persona=None,
         just_added = [e for e in (g.add(s, r, o, "text", i)
                                   for s, r, o in step["triplets"]) if e]
 
-        # An inferred triplet may enter only if it ATTACHES: one endpoint is
-        # already a node, so every inferred node is born connected and the
-        # graph cannot grow satellite clusters. Nothing repairs connectivity
-        # afterwards -- it is a property of admission.
-        #
-        # This replaces a `from`-provenance gate that produced exactly the
-        # wrong set. It asked whether each parent string was a node, but
-        # `from` holds free text: `knight is on pursuit` carried
-        # from=['hurried after'] -- a relation label, never a node -- and was
-        # rejected, while `pursuit is a chase` carried from=[] and `all([])`
-        # is True, so it was admitted. The anchoring inferences were dropped
-        # and the floating ones kept; {adventure, chase, pursuit} then sat
-        # off the graph from S7 to S13.
-        # Judged against the MAIN component, not merely "some node". A node
-        # that is itself off the main graph must not be allowed to anchor a
-        # cluster onto itself: at S3 that is what grew {cave, dragon, fire,
-        # legend} out of the stranded `dragon`. Main-component attachment
-        # leaves `dragon` alone until the text relates it to something
-        # (S4), and scored better on the reference besides (mean rho .822 vs
-        # .813 over the 13 sentences).
         comps = g.components()
         main = {n.key for n in comps[0]} if comps else set()
         gen = {}
         if generates:
-            # steps 2-3: the reader proposes, the structural checks and
-            # the neutral judge decide what counts as an inference from the text
             g.refresh_scores([tuple(k) for k in step["stated"]])
             own, plog = _reader_generates(llm, g, persona, step, i == 1, seen)
             context = " ".join(p["sentence"] for p in passes[:i])
-            licensed, failed = _neutral_license(llm, context, step["sentence"], own)
+            if C.NO_JUDGE:   # judge-off ablation: every valid proposal is licensed
+                licensed, failed = list(own), False
+            else:
+                licensed, failed = _neutral_license(llm, context, step["sentence"], own)
             gen = {"proposed": len(plog),
                    "valid": len(own),
                    "licensed": len(licensed), "license_failed": failed}
@@ -557,13 +439,10 @@ def read(passes, llm=None, persona=None,
         if persona is None:
             drawn, said = candidates, None
         elif generates and not C.STRICT_SELECTION:
-            drawn, said = candidates, None    # step 4 optional: the reader already chose
+            drawn, said = candidates, None
         else:
             drawn, said = _select_reader_inferences(llm, persona, step["sentence"], candidates)
 
-        # Re-checked against the graph as it ACTUALLY is, because a reader who
-        # declines an anchor must not receive its children: inference depth is
-        # persona-dependent, and no reader can end up with a satellite.
         added = _attaching(drawn, {n.key for n in comps[0]} if comps else set())
         stranded = len(drawn) - len(added)
         for c in added:
@@ -572,14 +451,14 @@ def read(passes, llm=None, persona=None,
             if e:
                 just_added.append(e)
             drawn_ever.update((s.lower(), o.lower()))
-            for x in (s, o):                  # the reader's own inferred-so-far list
+            for x in (s, o):
                 if generates and x not in seen and x.lower() not in {
                         w.lower() for w, _, _ in step["words"]}:
                     seen.append(x)
         counts.append({"candidates": len(candidates), "drawn": len(drawn),
                        "stranded": stranded, "said": said, **gen})
 
-        if generates:                         # what became of every proposal
+        if generates:
             lic = {tuple(c["triplet"]) for c in licensed}
             got = {tuple(c["triplet"]) for c in added}
             for p in plog:
@@ -591,9 +470,6 @@ def read(passes, llm=None, persona=None,
 
         stated_keys = [tuple(k) for k in step["stated"]]
         g.refresh_scores(stated_keys)
-        # Decay lives inside reactivation, as in v4. Without an LLM -- offline
-        # tests, or a failed call -- fall back to a plain timer fade, so the
-        # graph still decays instead of silently keeping every edge alive.
         explanations, shift = {}, False
         score_mode = C.RELATION_AGEING == C.AGEING_SCORE
         if score_mode:
@@ -630,13 +506,6 @@ def read(passes, llm=None, persona=None,
 
 
 def resolve(column, token, token_map=None):
-    """v4's get_word_lemma_score: given a word, return that node's score.
-
-    Tries the token as written, then its lemma, then any key in the column
-    that TOKEN_MAP canonicalises onto it -- so the reference's `rode` finds
-    our `ride`, and `kidnapping` finds `kidnap`. Returns 0.0 when the graph
-    has no such node, exactly as an absent row in v4's matrix.
-    """
     if token in column:
         return column[token]
     lem = " ".join(N.lemmas(token))
@@ -650,12 +519,6 @@ def resolve(column, token, token_map=None):
 
 
 def to_matrix(columns, vocab=None, token_map=None):
-    """Wide matrix in landscape_paper.csv's own format.
-
-    With `vocab`, emit exactly those rows and query the graph for each, as
-    v4's matrix step did against the Landscape paper's 20 tokens. Without it,
-    emit every token the graph produced.
-    """
     if vocab:
         lines = ["word/sentence " + " ".join(str(i) for i in range(1, len(columns) + 1))]
         for t in vocab:

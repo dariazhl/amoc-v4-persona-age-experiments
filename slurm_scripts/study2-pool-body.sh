@@ -13,13 +13,17 @@
 #   t07_r1  : generation mode, loose judge,  temperature 0.7, run 1 -> controlspool_genonly_loose_t07_r1_llm_score
 #   t07_r2  : generation mode, loose judge,  temperature 0.7, run 2 -> controlspool_genonly_loose_t07_r2_llm_score
 #             (each temperature-0.7 run builds its own story analysis)
+#   nojudge (optional): generation mode, NO judge (--no-judge), temperature 0
+#             -> controlspool_genonly_nojudge_llm_score; reuses the strict run's story analysis
+#             (from this job, or ${BASE}/controlspool_genonly_llm_score/story_analysis.json), so it
+#             differs from the strict and loose runs by the judge only (Paper A judge-off ablation)
 #   selection (optional): selection mode, temperature 0, score and LLM decay sharing one story analysis
 #             -> controlspool_selection_text, controlspool_selection_llm_score (Landscape check in the
 #             Study 1 setup)
 # All under ${OUTPUT_ROOT}/amoc_min/<model slug>/.
 #
 # Required from the caller:  MODEL, TP
-# Optional:  RUNS (default "strict loose t07_r1 t07_r2")  WORKERS (default 30, one per persona)
+# Optional:  RUNS (default "strict loose t07_r1 t07_r2"; add "nojudge" for the judge-off ablation)  WORKERS (default 30, one per persona)
 #            CHUNKS_DIR  OUTPUT_ROOT  LIMIT
 #
 # Submit one job per model from the repository on fep10 (log and working directory off /export/home):
@@ -83,12 +87,13 @@ MODELS_JSON="$(curl -sf "${VLLM_URL}/v1/models" || true)"
 [[ "${MODELS_JSON}" == *"\"${MODEL}\""* ]] || { echo "ERROR: ${MODEL} not served"; exit 4; }
 echo "vLLM ready"
 
-# One knight-story pass. Args: out_dir temperature generates(0/1) loose(0/1) llm_score(0/1) [story_analysis]
+# One knight-story pass. Args: out_dir temperature generates(0/1) loose(0/1) llm_score(0/1) [story_analysis] [nojudge(0/1)]
 run_knight() {
-    local out="$1" temp="$2" gen="$3" loose="$4" score="$5" story="${6:-}"
+    local out="$1" temp="$2" gen="$3" loose="$4" score="$5" story="${6:-}" nojudge="${7:-0}"
     local flags=()
     [[ "${gen}" == 1 ]] && flags+=(--persona-generates)
     [[ "${loose}" == 1 ]] && flags+=(--loose-license)
+    [[ "${nojudge}" == 1 ]] && flags+=(--no-judge)
     [[ "${score}" == 1 ]] && flags+=(--llm-score)
     [[ -n "${story}" ]] && flags+=(--story-analysis "${story}")
     mkdir -p "${out}"
@@ -118,11 +123,15 @@ for run in ${RUNS}; do
             run_knight "${out}" 0.0 1 1 1 "${STRICT_STORY}" ;;
         t07_r1|t07_r2)
             run_knight "${BASE}/controlspool_genonly_loose_${run}_llm_score" 0.7 1 1 1 ;;
+        nojudge)
+            story="${STRICT_STORY:-${BASE}/controlspool_genonly_llm_score/story_analysis.json}"
+            [[ -f "${story}" ]] || { echo "ERROR: nojudge needs the strict run's story analysis (${story}); run strict first"; exit 6; }
+            run_knight "${BASE}/controlspool_genonly_nojudge_llm_score" 0.0 1 0 1 "${story}" 1 ;;
         selection)
             out="${BASE}/controlspool_selection_text"
             run_knight "${out}" 0.0 0 0 0
             run_knight "${BASE}/controlspool_selection_llm_score" 0.0 0 0 1 "${out}/story_analysis.json" ;;
-        *) echo "ERROR: unknown run '${run}' (strict|loose|t07_r1|t07_r2|selection)"; exit 5 ;;
+        *) echo "ERROR: unknown run '${run}' (strict|loose|t07_r1|t07_r2|nojudge|selection)"; exit 5 ;;
     esac
 done
 echo "==== $(date '+%F %T') done: ${RUNS}"
